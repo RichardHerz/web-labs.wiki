@@ -1,0 +1,11 @@
+The file process_controller.js is common to all labs. It initializes the simulation and repeats the time-stepping loop. The file defines the parent object controller.
+
+Time-stepping is accomplished by method updateProcess executing and finishing by calling itself again after a specified wait. Method updateProcess is a subfunction of controller.runSimulation. The wait time is computed in order to cause all updates of the web page display to occur periodically in real time, as long as computations finish within the specified real time period, simParams.simTimeStep.
+
+Method updateProcess updates the simulation time, updates the process units, then updates the web page display. 
+
+During an update of the process units, method controller.updateProcessUnits first causes all process units to update their inputs from other units, then causes all units to update their states. During one execution of method updateProcess, method updateProcessUnits may be executed one or more times, as specified by the value of simParams.simStepRepeats. 
+
+The web page display is updated by method controller.updateDisplay. This method updates all data plots on the web page, which can include profile plots (x-y plots), strip chart plots (x-y plots that scroll with simulation time), and HTML CANVAS plots. 
+
+Finally, updateDisplay calls method controller.checkForSteadyState. That method determines when displays on the web page stop changing because all units have reached a steady state and then sets a flag so that main computations cease until the user changes an input, thus reducing CPU load. 
