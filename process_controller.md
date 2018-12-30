@@ -1,6 +1,6 @@
 The file process_controller.js is common to all labs. It initializes the simulation and repeats the time-stepping loop. The file defines the parent object controller.
 
-Time-stepping is accomplished by method updateProcess executing and finishing by calling itself again after a specified wait. Method updateProcess is a subfunction of controller.runSimulation. The wait time is computed in order to cause all updates of the web page display to occur periodically in real time, as long as computations finish within the specified real time period, simParams.simTimeStep.
+Time-stepping is accomplished by method updateProcess executing and finishing by calling itself again after a specified wait. Method updateProcess is a subfunction of controller.runSimulation. The wait time is computed in order to cause all updates of the web page display to occur periodically in real time, as long as computations finish within the specified real time period, simParams.updateDisplayTimingMs.
 
 Method updateProcess updates the simulation time, updates the process units, then updates the web page display. 
 
