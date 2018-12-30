@@ -4,7 +4,7 @@ Time-stepping is accomplished by method updateProcess executing and finishing by
 
 Method updateProcess updates the simulation time, updates the process units, then updates the web page display. 
 
-During an update of the process units, method controller.updateProcessUnits first causes all process units to update their inputs from other units, then causes all units to update their states. During one execution of method updateProcess, method updateProcessUnits may be executed one or more times, as specified by the value of simParams.simStepRepeats. 
+During an update of the process units, method controller.updateProcessUnits first causes all process units to update their inputs from other units, then causes all units to update their states. During one execution of method updateProcess, method updateProcessUnits may be executed one or more times, as specified by the value of simParams.simStepRepeats. For each execution of updateProcessUnits, simulation time is updated by the value of simParams.simTimeStep.
 
 The web page display is updated by method controller.updateDisplay. This method updates all data plots on the web page, which can include profile plots (x-y plots), strip chart plots (x-y plots that scroll with simulation time), and HTML CANVAS plots. 
 
