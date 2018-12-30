@@ -1,0 +1,14 @@
+Each lab is specified by an HTML file, a CSS file specific to the lab, one or more common CSS files, and two sets of Javascript (JS) files. One set of JS files is common to all labs. Another set is specific to one lab.
+
+The set of common JS files are: 
+* process_controller.js >> initializes the lab and runs the time stepping loop
+* process_interface.js >> processes user inputs from the web page
+* one or more plotter files, currently process_plotter_flot.js >> plots data on the web page
+* a set of common JQuery files >> used by the plotting scripts
+
+The set of JS files specific to one lab are:
+* process_plot_info.js >> defines the plots on the web page
+* process_sim_params.js >> specifies general simulation parameters
+* process_units.js >> sets the process unit objects in the simulation, may define some or all of the unit objects
+* one or more unit object definition files 
+
