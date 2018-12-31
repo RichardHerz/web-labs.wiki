@@ -1,4 +1,4 @@
-The file process_controller.js is common to all labs. It defines JS object controller. Methods of the controller object initialize the simulation and repeats the time-stepping loop.
+The file process_controller.js is common to all labs. It defines JS object controller. Methods of the controller object initialize the simulation and repeat the time-stepping loop.
 
 Time-stepping is accomplished by method updateProcess executing and finishing by calling itself again after a specified wait. Method updateProcess is a subfunction of controller.runSimulation. The wait time is computed in order to cause all updates of the web page display to occur periodically in real time, as long as computations finish within the specified real time period, simParams.updateDisplayTimingMs.
 
