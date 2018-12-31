@@ -13,9 +13,9 @@ The individual unit objects in one simulation may be defined in one or more of t
 
 (3) defined as a JS object in a separate file, then inserted into object processUnits in file process_units.js, e.g.,
 ```javascript
-  processUnits[0] = puHeatExchanger; // puHeatExchanger is an object
+  processUnits[0] = puReactor; // puReactor is an object defined in file puReactor.js
   processUnits[0].unitIndex = 0; // assign unitIndex to match processUnits index
   // clear for garbage collection
-  puHeatExchanger = null; // puHeatExchanger is an object
+  puHeatExchanger = null;
 ```
 
