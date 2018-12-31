@@ -9,3 +9,24 @@ During an update of the process units, method controller.updateProcessUnits firs
 The web page display is updated by method controller.updateDisplay. This method updates all data plots on the web page, which can include profile plots (x-y plots), strip chart plots (x-y plots that scroll with simulation time), and HTML CANVAS plots. Independent of this file, unit objects may write directly to output fields or other elements.
 
 Finally, updateDisplay calls method controller.checkForSteadyState. That method determines when displays on the web page stop changing because all units have reached a steady state and then sets a flag so that main computations cease until the user changes an input, thus reducing CPU load. 
+
+Below is a list of the methods of object controller. Method updateProcess runs the main time-stepping repeat by ending with a JS setTimeout call to execute itself after a specified wait time. The wait time is computed by updateProcess in order to update the state of the simulation and the display at regular real-time intervals.
+
+The main action of updateProcess is to update the simulation time, then call method updateProcessUnits, then call method updateDisplay. Method updateProcessUnits calls all process units to update their inputs from other units, then calls all process units to update their states.
+
+controller (object)
+	methods:
+		openThisLab
+		runSimulation
+			updateProcess
+		updateProcessUnits
+		updateDisplay
+		resetSimTime
+		resetSSflagsFalse
+		getStripPlotSpan
+		updateSimTime
+		toggleRunningFlag
+		stopRunningFlag
+		changeSimTimeStep
+		checkForSteadyState
+	
