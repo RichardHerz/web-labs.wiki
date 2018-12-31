@@ -15,10 +15,7 @@ The individual unit objects in one simulation may be defined in one or more of t
 ```javascript
   processUnits[0] = puHeatExchanger; // puHeatExchanger is an object
   processUnits[0].unitIndex = 0; // assign unitIndex to match processUnits index
-```
-then object cleared for garbage collection, e.g.,
-```javascript
+  // clear for garbage collection
   puHeatExchanger = null; // puHeatExchanger is an object
 ```
-
 
