@@ -12,8 +12,6 @@ Finally, updateDisplay calls method controller.checkForSteadyState. That method 
 
 Below is a list of the methods of object controller. Method updateProcess runs the main time-stepping repeat by ending with a JS setTimeout call to execute itself after a specified wait time. The wait time is computed by updateProcess in order to update the state of the simulation and the display at regular real-time intervals.
 
-The main action of updateProcess is to update the simulation time, then call method updateProcessUnits, then call method updateDisplay. Method updateProcessUnits calls all process units to update their inputs from other units, then calls all process units to update their states.
-
 ```javascript
 controller (object)
 	methods:
@@ -31,3 +29,6 @@ controller (object)
 		changeSimTimeStep
 		checkForSteadyState
 ````
+The main action of updateProcess is to call method updateSimTime, then call method updateProcessUnits, then call method updateDisplay. Method updateProcessUnits calls all process units to update their inputs from other units (updateInputs), then calls all process units to update their states (updateState). Method updateDisplay calls all process units to update their display (updateDisplay), then calls methods in object plotter to generate the data plots on the web page. 
+
+The main action of each unit's updateDisplay method is to update the data arrays for the plots but not to generate the plots. This is in order to allow a plot to display data from more than one unit. Additionally, a unit's updateDisplay method may update elements on the web page that are specific to that unit, such as changing the color of the contents of a reactor or heat exchanger.
