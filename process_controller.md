@@ -14,6 +14,7 @@ Below is a list of the methods of object controller. Method updateProcess runs t
 
 The main action of updateProcess is to update the simulation time, then call method updateProcessUnits, then call method updateDisplay. Method updateProcessUnits calls all process units to update their inputs from other units, then calls all process units to update their states.
 
+```javascript
 controller (object)
 	methods:
 		openThisLab
@@ -29,4 +30,4 @@ controller (object)
 		stopRunningFlag
 		changeSimTimeStep
 		checkForSteadyState
-	
+````
