@@ -33,3 +33,21 @@ controller (object)
 The main action of updateProcess is to call method updateSimTime, then call method updateProcessUnits, then call method updateDisplay. Method updateProcessUnits calls all process units to update their inputs from other units (updateInputs), then calls all process units to update their states (updateState). Method updateDisplay calls all process units to update their display (updateDisplay), then calls methods in object plotter to generate the data plots on the web page. 
 
 The main action of each unit's updateDisplay method is to update the data arrays for the plots but not to generate the plots. This is in order to allow a plot to display data from more than one unit. Additionally, a unit's updateDisplay method may update elements on the web page that are specific to that unit, such as changing the color of the contents of a reactor or heat exchanger.
+
+Below is a list of the top-level variables of object controller:
+
+```javascript
+controller (object)
+	variables:
+		simTime
+		oldSimTime
+		ssFlag
+		ssStartTime
+		stripPlotSpan
+````
+
+Variable simTime contains the current value of the simulation time. Simulation time starts increasing from zero after loading the web page and clicking the run/pause button (toggles button display from run to pause). Clicking pause (toggles button display to run), or one of the copy data buttons, pauses the increase in simTime. Clicking run again resumes the increase in simTime. Clicking reset resets simTime to zero. 
+
+The other variables listed, along with simTime, are used in detecting and flagging when the simulation reaches a steady state. When this happens, unit computations cease until the user changes an input value. This is done in order to reduce CPU demand by a simulation that is not changing. 
+
+Variable simTime is incremented by method controller.updateSimTime. Variable simTime is reset to zero by method interface.resetThisLab calling method controller.resetSimTime. Variable simTime is used by method interface.copyData and by individual process units. 
