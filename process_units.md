@@ -16,6 +16,6 @@ The individual unit objects in one simulation may be defined in one or more of t
   processUnits[0] = puReactor; // puReactor is an object defined in file puReactor.js
   processUnits[0].unitIndex = 0; // assign unitIndex to match processUnits index
   // clear for garbage collection
-  puHeatExchanger = null;
+  puReactor = null;
 ```
 
