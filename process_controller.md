@@ -15,19 +15,19 @@ Below is a list of the methods of object controller. Method updateProcess runs t
 ```javascript
 controller (object)
 	methods:
-		openThisLab
-		runSimulation
-			updateProcess
-		updateProcessUnits
-		updateDisplay
-		toggleRunningFlag
-		stopRunningFlag
-		resetSimTime
-		updateSimTime
-		changeSimTimeStep
-		resetSSflagsFalse
-		getStripPlotSpan
-		checkForSteadyState
+		openThisLab()
+		runSimulation()
+			updateProcess()
+		updateProcessUnits()
+		updateDisplay()
+		toggleRunningFlag()
+		stopRunningFlag()
+		resetSimTime()
+		updateSimTime()
+		changeSimTimeStep()
+		resetSSflagsFalse()
+		getStripPlotSpan()
+		checkForSteadyState()
 ````
 
 The main action of updateProcess is to call method updateSimTime, then call method updateProcessUnits, then call method updateDisplay. Method updateProcessUnits calls all process units to update their inputs from other units (updateInputs), then calls all process units to update their states (updateState). Method updateDisplay calls all process units to update their display (updateDisplay), then calls methods in object plotter to generate the data plots on the web page. 
@@ -39,12 +39,15 @@ Below is a list of the top-level variables of object controller:
 ```javascript
 controller (object)
 	variables:
+		runningFlag
 		simTime
 		oldSimTime
 		ssFlag
 		ssStartTime
 		stripPlotSpan
 ````
+
+Variable runningFlag controls whether or not the simulation runs and variable controller.simTime increases, or the simulation is stopped or paused. On opening the lab web page, runningFlag is set to false initially on definition of object controller. The value of runningFlag can change by user clicks of the run/pause button (toggles value), the reset button (sets to false), and the copy data buttons (sets to false).
 
 Variable simTime contains the current value of the simulation time. Simulation time starts increasing from zero after loading the web page and clicking the run/pause button (toggles button display from run to pause). Clicking pause (toggles button display to run), or one of the copy data buttons, pauses the increase in simTime. Clicking run again resumes the increase in simTime. Clicking reset resets simTime to zero. 
 
