@@ -17,5 +17,5 @@ interface (object)
 ````
 Methods runThisLab, resetThisLab, and copyData are called by user clicks on UI buttons. Method updateUIparams can be called by user clicks on UI buttons or entries in UI fields. It calls the updateUIparams methods of all units. Unit updateUIparams methods may also be called by UI controls specific to a unit. 
 
-Method getInputValue is called from the updateUIparams methods of individual units. Its input arguments are the unitIndex value of the calling unit and the unit's variable to which the input value is assigned by the unit. 
+Method getInputValue is called from the updateUIparams methods of individual units. Its input arguments are the index of the calling unit and the index of the unit's variable to which the input value is assigned. 
 

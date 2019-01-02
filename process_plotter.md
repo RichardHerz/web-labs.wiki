@@ -10,4 +10,26 @@ Profile and strip chart plots are actually both x-y plots. The method plotter.ge
 
 HTML canvas element plots display the color-coded variation of a variable over a two-dimensional field, either a 2D space or a space-time field. Note that the size of HTML canvas elements must be specified by size attributes in the canvas tag and not by CSS. 
 
+Object plotter has one child object:
 
+```javascript
+interface (object)
+	child objects:
+		plotArrays(pUnitIndex,pVar)
+```
+Object interface.plotArrays holds plot definitions between display updates in its array plot[]. Its array plotFlag[] holds flag values that determine whether a plot only has its data points and lines updated, or is generated completely including axes, legends, etc. Updating only data points and lines saves execution time.
+
+Below is a list of the methods of object plotter.
+
+```javascript
+interface (object)
+	methods:
+		getPlotData(plotInfoNum)
+		plotPlotData(pData, pNumber)
+		initPlotData(numVars, numPlotPoints)
+		plotColorCanvasPlot(pNumber)
+		jetColorMap(n)
+		initColorCanvasArray(numVars, numXpts, numYpts)
+		plotColorCanvasPixelList(pNumber, xLocArray, yLocArray, small)
+``` 
+		
