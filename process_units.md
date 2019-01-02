@@ -2,7 +2,7 @@ The file process_units.js is specific to one lab. It defines the JS object proce
 
 Process units are defined as indexed child objects in order to allow object controller to access all of them in a repeat using a numeric index.
 
-The individual unit objects in one simulation may be defined in one or more of the following ways:
+The individual unit objects in one simulation may be defined in one or more of the following ways in a single instance of file process_units.js:
 
 (1) defined in the file process_units.js
 
