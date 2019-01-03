@@ -7,7 +7,7 @@ This file lists the top-level variables and the methods which must be included i
 ```javascript
 process unit (object)
 	top-level variables:
-		unitIndex - used by this.updateUIparams method
+		unitIndex - used by updateUIparams method
 		name
 		unitStepRepeats - used by updateState method
 		unitTimeStep - used by updateState method
