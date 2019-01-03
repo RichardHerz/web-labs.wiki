@@ -44,11 +44,11 @@ process unit (object)
 		checkForSteadyState()
 ```
 
-Method getInputs is recommended to be used in order to place at the top of this unit''s object definition the references to the external units from which this unit is to get info. 
+Method getInputs is recommended to be used in order to place at the top of this unit's object definition the references to the external units from which this unit is to get info. 
 
-Method initialize will have references to HTML ID''s assigned to the dataInputs array. 
+Method initialize will have references to HTML ID's assigned to the dataInputs array. 
 
-Any other references to HTML elements should also be placed at the top of this unit''s object definition in order to keep all external references in a noticeable location and not buried down in the body of the object definition. 
+Any other references to HTML elements should also be placed at the top of this unit's object definition in order to keep all external references in a noticeable location and not buried down in the body of the object definition. 
 
 
 
