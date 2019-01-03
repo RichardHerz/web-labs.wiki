@@ -13,8 +13,8 @@ process unit (object)
 		unitTimeStep - used by updateState method
 		ssCheckSum - used by checkForSteadyState method
 		residenceTime - used by controller.checkForSteadyState method
-		* other variables that are shared by two or more methods
-			or need to be accessed by other units *
+		**other variables that are shared by two or more methods
+			or need to be accessed by other units**
 	arrays which hold input parameter info:
 		dataHeaders[] - variable name as used in data tables
 		dataInputs[] - HTML ID of input field
@@ -24,7 +24,7 @@ process unit (object)
 		dataInitial[] - initial value of input parameter
 		dataValues[] - current value of input parameter for use in data table
 	arrays which hold plot data,
-	  only required are those used to display this unit''s info:
+	  only required are those used to display this unit's info:
 		profileData[] - for plot type 'profile'
 		stripData[] - for plot type 'strip'
 		colorCanvasData[] - for plot type 'canvas'
