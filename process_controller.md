@@ -38,7 +38,7 @@ Below is a list of the top-level variables of object controller:
 
 ```javascript
 controller (object)
-	variables:
+	top-level variables:
 		runningFlag
 		simTime
 		oldSimTime
