@@ -5,13 +5,13 @@ See the wiki page process_units for a list of the methods of registering a unit 
 This file lists the top-level variables and the methods which must be included in a unit object. For an individual unit, other variables and methods may be added.
 
 ```javascript
-unit object
+process unit (object)
 	top-level variables:
 		unitIndex - used by this.updateUIparams method
 		name
-		unitStepRepeats - used by this.updateState method
-		unitTimeStep - used by this.updateState method
-		ssCheckSum - used by this.checkForSteadyState method
+		unitStepRepeats - used by updateState method
+		unitTimeStep - used by updateState method
+		ssCheckSum - used by checkForSteadyState method
 		residenceTime - used by controller.checkForSteadyState method
 		* other variables that are shared by two or more methods
 			or need to be accessed by other units *
@@ -24,14 +24,14 @@ unit object
 		dataInitial[] - initial value of input parameter
 		dataValues[] - current value of input parameter for use in data table
 	arrays which hold plot data,
-	  only required are those used to display this unit's info:
+	  only required are those used to display this unit''s info:
 		profileData[] - for plot type 'profile'
 		stripData[] - for plot type 'strip'
 		colorCanvasData[] - for plot type 'canvas'
 ```
 
 ```javascript
-unit object
+process unit (object)
 	optional methods:
 		getInputs() - when present, used by updateUIparams
 	required methods:
@@ -43,4 +43,14 @@ unit object
 		updateDisplay()
 		checkForSteadyState()
 ```
+
+Method getInputs is recommended to be used in order to place at the top of this unit''s object definition the references to the external units from which this unit is to get info. 
+
+Method initialize will have references to HTML ID''s assigned to the dataInputs array. 
+
+Any other references to HTML elements should also be placed at the top of this unit''s object definition in order to keep all external references in a noticeable location and not buried down in the body of the object definition. 
+
+
+
+
 
