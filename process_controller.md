@@ -53,4 +53,4 @@ Variable simTime contains the current value of the simulation time. Simulation t
 
 The other variables listed, along with simTime, are used in detecting and flagging when the simulation reaches a steady state. When this happens, unit computations cease until the user changes an input value. This is done in order to reduce CPU demand by a simulation that is not changing. 
 
-Variable simTime is incremented by method controller.updateSimTime. Variable simTime is reset to zero by method interface.resetThisLab calling method controller.resetSimTime. Variable simTime is used by method interface.copyData and by individual process units. 
+Variable simTime is incremented by method controller.updateSimTime. Variable simTime is reset to zero by method interfacer.resetThisLab calling method controller.resetSimTime. Variable simTime is used by method interfacer.copyData and by individual process units. 

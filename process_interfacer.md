@@ -1,13 +1,13 @@
-The file process_interface.js is common to all labs. It defines JS object interface, whose methods handle the run/pause and reset buttons, and get data from input fields. 
+The file process_interfacer.js is common to all labs. It defines JS object interfacer, whose methods handle the run/pause and reset buttons, and get data from input fields. Note, "interface" is a reserved word in JavaScript, thus, "interfacer."
 
 The method copyData is called by buttons next to plots on the web page. This method writes data displayed in the plot to a table in a popup window. Users may select and copy this table, then paste into a data analysis program of their choice.
 
 The lab-specific file process_plot_info.js defines the plots that appear on a web page. Some variables associated with a plot may have the 'show' property value of 'tabled' which means that the variable does not appear on the plot nor the plot legend but will appear the the table associated with the plot. 
 
-Below is a list of the methods of object interface.
+Below is a list of the methods of object interfacer.
 
 ```javascript
-interface (object)
+interfacer (object)
 	methods:
 		runThisLab()
 		resetThisLab()
