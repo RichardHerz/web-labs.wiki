@@ -13,16 +13,16 @@ HTML canvas element plots display the color-coded variation of a variable over a
 Object plotter has one child object:
 
 ```javascript
-interfacer (object)
+plotter (object)
 	child objects:
 		plotArrays
 ```
-Object interfacer.plotArrays holds plot definitions between display updates in its array plot[]. Its array plotFlag[] holds flag values that determine whether a profile or strip plot only has its x-y data points and lines updated, or is generated completely including axes, legends, etc. Updating only data points and lines saves execution time.
+Object plotter.plotArrays holds plot definitions between display updates in its array plot[]. Its array plotFlag[] holds flag values that determine whether a profile or strip plot only has its x-y data points and lines updated, or is generated completely including axes, legends, etc. Updating only data points and lines saves execution time.
 
 Below is a list of the methods of object plotter:
 
 ```javascript
-interfacer (object)
+plotter (object)
 	methods:
 		getPlotData(plotInfoNum)
 		plotPlotData(pData, pNumber)
