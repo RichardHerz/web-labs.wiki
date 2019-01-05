@@ -6,7 +6,7 @@ The plotter methods are called by the method controller.updateDisplay in file pr
 
 The types of plots which can be generated are profile plots (x-y plots), strip chart plots (x-y plots that scroll with simulation time), and HTML CANVAS plots.
 
-This lab has examples of all three types of plots: Lab 8 – Dynamic simulation of an adiabatic packed-bed reactor with feed-product heat exchange.
+These labs have examples of all three types of plots: Lab 2 – Dynamic diffusion and reaction in a porous solid catalyst, and Lab 8 – Dynamic simulation of an adiabatic packed-bed reactor with feed-product heat exchange.
 
 Profile and strip chart plots are both x-y plots. The method plotter.getPlotData gets profile plot data from unit arrays which must be named profileData, and gets strip chart data from unit arrays which must be named stripData. Once the data is accessed, a single, static x-y plot is displayed the each updateDisplay call from the controller object. The difference is that profile plots display the variation of a variable over a static field of the independent variable, such as space within a process unit. In contrast, a strip chart plot displays the variation of a variable over a scrolling window of simulation time. Both types of plots will change at each updateState as long as at least one variable in the display has not reached steady state.
 
