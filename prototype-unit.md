@@ -24,7 +24,7 @@ process unit (object)
 		dataInitial[] - initial value of input parameter
 		dataValues[] - current value of input parameter for use in data table
 	arrays which hold plot data,
-	  only required are those used to display info of this unit:
+	  those required are only those used to display info of this unit:
 		profileData[] - for plot type 'profile'
 		stripData[] - for plot type 'strip'
 		colorCanvasData[] - for plot type 'canvas'
