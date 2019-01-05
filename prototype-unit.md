@@ -2,7 +2,7 @@ This wiki page describes the elements in a prototypical process unit object defi
 
 See the wiki page process_units for a list of the methods of registering a unit object with the simulation. Unit objects may be written directly as JS objects, or they may be created from a JS constructor function. 
 
-This file lists the top-level variables and the methods which must be included in a unit object. For an individual unit, other variables and methods may be added.
+This page lists the top-level variables and the methods which must be included in a unit object. For an individual unit, other variables and methods may be added.
 
 ```javascript
 process unit (object)
