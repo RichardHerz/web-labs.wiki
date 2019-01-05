@@ -1,4 +1,4 @@
-The file process_units.js is specific to one lab. It defines the JS object processUnits. Object processUnits has a child object that defines one process unit. The contents of object processUnits must be only the process unit child objects. A lab may consist of one or more process units.
+The file process_units.js is specific to one lab. It defines the JS object processUnits. Object processUnits contains one or more child objects. Each child object defines one process unit. The contents of object processUnits must be only the process unit child objects.
 
 Process units are defined as indexed child objects in order to allow object controller to access all of them in a repeat using a numeric index.
 
@@ -15,7 +15,6 @@ The individual unit objects in one simulation may be defined in one or more of t
 ```javascript
   processUnits[0] = puReactor; // puReactor is an object defined in file puReactor.js
   processUnits[0].unitIndex = 0; // assign unitIndex to match processUnits index
-  // clear for garbage collection
-  puReactor = null;
+  puReactor = null; // clear for garbage collection
 ```
 
