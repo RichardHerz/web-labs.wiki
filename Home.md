@@ -1,3 +1,6 @@
+
+*What's happening now (Jan, 2019)*: Code development is in a hiatus as we learn about message passing in OOP and functional programming. This is step 4 in our [iterative process](http://reactorlab.net/2016/11/05/web-app-experiments-development-practice/): 1) add functionality, 2) group repeating code in objects and function, 3) refine user interface, 4) study design principles and incorporate better practice.
+
 Web Labs is a project of [ReactorLab.net](http://reactorlab.net/web-labs/). The labs are interactive simulations of physical processes of the type "continuous simulation" or "system dynamics simulation." In this type of simulation, the system evolves continuously as simulation time proceeds. The user can change input parameter values during evolution of the system, thus changing the simulation results. 
 
 Our purpose is to provide labs which help users increase their understanding of physical systems through active participation. This involves approximate solutions which should not be used to design actual systems. 
