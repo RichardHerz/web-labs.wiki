@@ -4,7 +4,7 @@ For page layout, we use our GitHub project [*lcCardLayoutToWeb*](https://github.
 
 In order to design a new web lab, only the files specific to the new lab need to be written. The common JS files are meant to be the same for all web labs.
 
-On loading, these files define five global JS objects: controller, interfacer, plotter, simParmas, and processUnits. These objects contain all the data and methods for a lab.
+On loading, these files define five global JS objects: controller, interfacer, plotter, simParams, and processUnits. These objects contain all the data and methods for a lab.
 
 The set of common JS files are:
 * process_controller.js >> initializes the lab and runs the time stepping loop
