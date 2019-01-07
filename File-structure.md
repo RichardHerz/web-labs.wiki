@@ -15,7 +15,7 @@ The set of common JS files are:
 The set of JS files specific to one lab are:
 * process_plot_info.js >> defines the plots on the web page
 * process_sim_params.js >> specifies general simulation parameters
-* process_units.js >> sets the process unit objects in the simulation, may define some or all of the unit objects
+* process_units.js >> registers the process unit objects in the simulation, may define some or all of the unit objects
 * one or more unit object definition files
 
 Each type of file is described by a page in this Wiki.
