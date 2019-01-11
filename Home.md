@@ -2,7 +2,7 @@ __*Web Labs*__ is a project of [*ReactorLab.net*](http://reactorlab.net/web-labs
 
 Our purpose is to provide labs which help users understand physical systems through active participation.
 
-__*What's happening*__ (Jan, 2019): Code development is in a hiatus as we are at step 4 in our iterative [development practice](http://reactorlab.net/2016/11/05/web-app-experiments-development-practice/): 1) add functionality, 2) group repeating code in functions and objects, 3) refine user interface, 4) study design principles and incorporate better practice.
+__*What's happening*__ (Jan, 2019): Code development is in hiatus, as we are at step 4 in our iterative [development practice](http://reactorlab.net/2016/11/05/web-app-experiments-development-practice/): 1) add functionality, 2) group repeating code in functions and objects, 3) refine user interface, 4) study design principles and incorporate better practice.
 
 A lab is composed of one or more JavaScript objects representing process units. Each process unit object contains data describing its current and past state, and methods which provide for changes in the unit's state as simulation time proceeds. A process unit may exchange data with other process units.
 
