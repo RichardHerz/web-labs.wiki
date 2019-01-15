@@ -16,4 +16,4 @@ The individual unit objects in one simulation may be defined in *one or more* of
 ```javascript
   processUnits[0] = new puHeatExchanger(0); // [] and () index # must match
 ```
-Method (3) is preferred in order to allow definition of private and public properties and methods in the process units. The current labs include use of all three methods. For example, see labs 1, 5 and 9 for use of method 3.
+Method (3) is preferred in order to allow definition of private and public properties and methods in the process units. The current labs include use of all three methods. For example, see labs 1, 5 and 9 for use of method (3).
