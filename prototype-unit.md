@@ -36,10 +36,10 @@ process unit (object)
 		initialize() - load arrays which hold input parameter info
 		reset()
 		updateUIparams() - get info from inputs on web page
-		updateInputs() - get info from zero or more other units
-		updateState()
-		updateDisplay()
-		checkForSteadyState()
+		updateInputs() // called by controller.updateProcessUnits()
+		updateState() // called by controller.updateProcessUnits()
+		updateDisplay() // called by controller.updateDisplay() 
+		checkForSteadyState() // called by controller.checkForSteadyState() 
 ```
 Method initialize will have references to HTML ID's assigned to the dataInputs array. 
 
