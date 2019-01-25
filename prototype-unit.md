@@ -33,9 +33,9 @@ process unit (object)
 ```javascript
 process unit (object)
 	required methods:
-		initialize() - load arrays which hold input parameter info
+		initialize()  // called by controller.openThisLab()
 		reset()
-		updateUIparams() - get info from inputs on web page
+		updateUIparams() // called by interfacer.updateUIparams() or HTML inputs 
 		updateInputs() // called by controller.updateProcessUnits()
 		updateState() // called by controller.updateProcessUnits()
 		updateDisplay() // called by controller.updateDisplay() 
