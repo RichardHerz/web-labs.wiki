@@ -7,34 +7,34 @@ This page lists the top-level variables and the methods which must be included i
 ```javascript
 process unit (object)
 	top-level variables:
-		unitIndex - used by updateUIparams method
-		name
-		unitStepRepeats - used by updateState method
-		unitTimeStep - used by updateState method
-		ssCheckSum - used by checkForSteadyState method
-		residenceTime - used by controller.checkForSteadyState method
+		unitIndex // used by this.updateUIparams() method
+		name // used by interfacer.copyData()
+		unitStepRepeats // used by this.updateState()
+		unitTimeStep // used by this.updateState()
+		ssCheckSum // used by this.checkForSteadyState()
+		residenceTime // used by controller.checkForSteadyState()
 		**other variables that are shared by two or more methods
 			or need to be accessed by other units**
 	arrays which hold input parameter info:
-		dataHeaders[] - variable name as used in data tables
-		dataInputs[] - HTML ID of input field
+		dataHeaders[] // variable name as used in data tables
+		dataInputs[] // HTML ID of input field
 		dataUnits[]
 		dataMin[]
 		dataMax[]
-		dataInitial[] - initial value of input parameter
-		dataValues[] - current value of input parameter for use in data table
+		dataInitial[] // initial value of input parameter
+		dataValues[] // current value of input parameter for use in data table
 	arrays which hold plot data,
 	  those required are only those used to display info of this unit:
-		profileData[] - for plot type 'profile'
-		stripData[] - for plot type 'strip'
-		colorCanvasData[] - for plot type 'canvas'
+		profileData[] // for plot type 'profile'
+		stripData[] // for plot type 'strip'
+		colorCanvasData[] // for plot type 'canvas'
 ```
 
 ```javascript
 process unit (object)
 	required methods:
-		initialize()  // called by controller.openThisLab()
-		reset()
+		initialize() // called by controller.openThisLab()
+		reset() // called by interfacer.resetThisLab() 
 		updateUIparams() // called by interfacer.updateUIparams() or HTML inputs 
 		updateInputs() // called by controller.updateProcessUnits()
 		updateState() // called by controller.updateProcessUnits()
