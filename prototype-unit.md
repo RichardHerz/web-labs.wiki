@@ -18,7 +18,7 @@ process unit (object)
 	arrays which hold input parameter info:
 		dataHeaders[] // variable name as used in data tables
 		dataInputs[] // HTML ID of input field
-		dataUnits[]
+		dataUnits[] // dimensional units of variable (e.g., kg, m, s)
 		dataMin[]
 		dataMax[]
 		dataInitial[] // initial value of input parameter
