@@ -22,7 +22,7 @@ process unit (object)
 		dataMin[]
 		dataMax[]
 		dataInitial[] // initial value of input parameter
-		dataValues[] // current value of input parameter for use in data table
+		dataValues[] // current value of input parameter for use in copy data table
 	arrays which hold plot data,
 	  those required are only those used to display info of this unit:
 		profileData[] // for plot type 'profile'
