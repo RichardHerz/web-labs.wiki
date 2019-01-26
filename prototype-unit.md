@@ -16,9 +16,9 @@ process unit (object)
 		**other variables that are shared by two or more methods
 			or need to be accessed by other units**
 	arrays which hold input parameter info:
-		dataHeaders[] // variable name as used in data tables
-		dataInputs[] // HTML ID of input field
-		dataUnits[] // dimensional units of variable (e.g., kg, m, s)
+		dataHeaders[] // parameter name as used in data tables 
+		dataInputs[] // HTML ID of input field 
+		dataUnits[] // dimensional units (e.g., kg, m, s) 
 		dataMin[]
 		dataMax[]
 		dataInitial[] // initial value of input parameter
