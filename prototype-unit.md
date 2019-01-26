@@ -45,7 +45,9 @@ Method initialize will have references to HTML ID's assigned to the dataInputs a
 
 Any other references to HTML elements should also be placed at the top of this unit's object definition in order to keep all external references in a noticeable location and not buried down in the body of the object definition. 
 
+Method updateInputs gets values from other process unit objects and assigns them to this unit's variables. This method should be placed near the top of this unit's definition and identified clearly so that it is easy for the reader to find the inputs. We have tried other ways of defining inputs but find that this is the least abstract, most direct way. 
 
+Also to be placed near the top of this process unit's definition and to be identified clearly as such are this unit's output variables which are to be accessed by other process units.
 
 
 
