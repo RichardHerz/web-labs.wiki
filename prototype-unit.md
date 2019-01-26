@@ -16,13 +16,13 @@ process unit (object)
 		**other variables that are shared by two or more methods
 			or need to be accessed by other units**
 	arrays which hold input parameter info:
-		dataHeaders[] // parameter name as used in data tables 
+		dataHeaders[] // parameter name as used in copy data tables 
 		dataInputs[] // HTML ID of input field 
 		dataUnits[] // dimensional units (e.g., kg, m, s) 
 		dataMin[]
 		dataMax[]
 		dataInitial[] // initial value of input parameter
-		dataValues[] // current value of input parameter for use in copy data table
+		dataValues[] // current value of input parameter for use in copy data tables
 	arrays which hold plot data,
 	  those required are only those used to display info of this unit:
 		profileData[] // for plot type 'profile'
