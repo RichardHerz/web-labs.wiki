@@ -8,7 +8,7 @@ On loading, these files define five global JS objects: controller, interfacer, p
 
 The set of common JS files are:
 * process_controller.js >> initializes and updates the lab
-* process_interfacer.js >> processes user inputs from the web page, starts and stop time stepping
+* process_interfacer.js >> processes inputs from the web page, starts and stop time stepping
 * one or more plotter files, currently process_plotter_flot.js >> plots data on the web page
 * a set of common jQuery files >> used by the plotting scripts
 
