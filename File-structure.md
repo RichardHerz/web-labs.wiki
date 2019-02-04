@@ -7,8 +7,8 @@ In order to design a new web lab, only the files specific to the new lab need to
 On loading, these files define five global JS objects: controller, interfacer, plotter, simParams, and processUnits. These objects contain all the data and methods for a lab.
 
 The set of common JS files are:
-* process_controller.js >> initializes the lab and runs the time stepping loop
-* process_interfacer.js >> processes user inputs from the web page
+* process_controller.js >> initializes and updates the lab
+* process_interfacer.js >> processes user inputs from the web page, starts and stop time stepping
 * one or more plotter files, currently process_plotter_flot.js >> plots data on the web page
 * a set of common jQuery files >> used by the plotting scripts
 
