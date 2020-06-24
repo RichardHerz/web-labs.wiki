@@ -53,10 +53,10 @@ A new variable, qval, must be defined at the top of the initialize method.
     // SPECIAL - THIS LAB IS A QUIZ
     let qval; // initialize qval
 ```
-For each variable in the process unit that is to be hidden to the user as a quiz input, you need the following. 
+For each variable in the process unit that is to be hidden to the user as a quiz input, you need the following for that variable in the initialize method. <i>Future work: Since this code is the same for all quiz variables, it could be put in a common JS function and then supplied with the process unit index and the quiz variable index.</i>
 
 ```javascript
-  // SPECIAL - this is a quiz var - need to set quiz value & put in html input
+    // SPECIAL - this is a quiz var - need to set quiz value & put in html input
     // because updateUIparams runs after this
     this.dataQuizInputs[v] = true;
     qval = this.dataMin[v] + Math.random() * (this.dataMax[v] - this.dataMin[v]);
