@@ -42,5 +42,27 @@ needs to have modifications to each of those input variable definitions in the u
 ```javascript
   // define arrays to hold info for variables
   // these will be filled with values in method initialize()
+...
   dataQuizInputs : [], // SPECIAL - set to true only for quiz input vars
 ```
+A new variable, qval, must be defined at the top of the initialize method. 
+
+```javascript
+  initialize : function() {
+    //
+    // SPECIAL - THIS LAB IS A QUIZ
+    let qval; // initialize qval
+```
+For each variable in the process unit that is to be hidden to the user as a quiz input, you need the following. 
+
+```javascript
+  // SPECIAL - this is a quiz var - need to set quiz value & put in html input
+    // because updateUIparams runs after this
+    this.dataQuizInputs[v] = true;
+    qval = this.dataMin[v] + Math.random() * (this.dataMax[v] - this.dataMin[v]);
+    // both html and jquery method below work
+    document.getElementById(this.dataInputs[v]).setAttribute('value',qval); // this is html
+    // $("#"+this.dataInputs[v]).val(qval); // this is jquery
+``` 
+
+
