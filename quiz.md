@@ -42,6 +42,5 @@ needs to have modifications to each of those input variable definitions in the u
 ```javascript
   // define arrays to hold info for variables
   // these will be filled with values in method initialize()
-...
   dataQuizInputs : [], // SPECIAL - set to true only for quiz input vars
 ```
