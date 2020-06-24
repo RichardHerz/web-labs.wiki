@@ -29,5 +29,5 @@ here is a button to cover the input id="input_field_k_300K":
 <!-- NEW QUIZ -->
 <input type="button" id="button_quiz_k_300K" value="???"
    onclick="interfacer.checkQuizAnswer(0,0)">
-   <!-- checkQuizAnswer argument is pu index, var index in pu dataHeaders[] -->
+   <!-- checkQuizAnswer argument is process unit index, var index in pu dataHeaders[] -->
 ```
