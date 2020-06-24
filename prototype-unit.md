@@ -23,7 +23,7 @@ process unit (object)
 		dataMax[]
 		dataInitial[] // default used when user enters NaN
 		dataValues[] // current value of parameter for use in copy data tables
-                dataQuizInputs[] // needed and true only for quiz input vars 
+                dataQuizInputs[] // needed and true only for quiz input var values unknown to user
 	arrays which hold plot data,
 	  those required are only those used to display info of this unit:
 		profileData[] // for plot type 'profile'
