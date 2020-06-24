@@ -47,35 +47,29 @@ described below, and also in the method interfacer.checkQuizAnswer in the common
   // define arrays to hold info for variables
   // these will be filled with values in method initialize()
 ...
-  dataQuizInputs : [], // SPECIAL - set to true only for quiz input vars
+  dataQuizInputs : [], // SPECIAL for quizzes, set by interfacer.initializeQuizVar
 ```
 
-A new variable, qval, must be defined at the top of the initialize method.
-```javascript
-  initialize : function() {
-    //
-    // SPECIAL - THIS LAB IS A QUIZ
-    let qval; // initialize qval
-```
 The array dataQuizInputs and variable qval are used in the code below for each quiz input variable.
 
-For each variable in the process unit that is to be hidden to the user as a quiz input, you need the following at the end of the definitions for that variable in the initialize method. The array dataQuizInputs does not need a value to be specified for non-quiz variables.
+For each variable in the process unit that is to be hidden to the user as a quiz input, you need the following at the end of the definition for that variable in the initialize method.
 
 ```javascript
-    // SPECIAL - this is a quiz var - need to set quiz value & put in html input
-    // because updateUIparams runs after this
-    this.dataQuizInputs[v] = true;
-    qval = this.dataMin[v] + Math.random() * (this.dataMax[v] - this.dataMin[v]);
-    // both html and jquery method below work
-    document.getElementById(this.dataInputs[v]).setAttribute('value',qval); // this is html
-    // $("#"+this.dataInputs[v]).val(qval); // this is jquery
+    // SPECIAL - this is a quiz input variable
+    interfacer.initializeQuizVar(this.unitIndex,v);
 ```
-<i>Future work: Since the code above is the same for all quiz variables, it could be put in a common JS function and then supplied with a list of the process unit indexes and quiz variable indexes. In that case, the variable qval is not needed in the process unit definition.</i>
 
 __*Quiz methods in common JS files*__
 
-The common JS file process_interfacer.js contains two references to quiz labs:
+The common JS file process_interfacer.js contains three methods referring to quiz labs:
+
+Method interfacer.initializeQuizVar is called a process unit's initialize method
+during definition of each quiz input variable. It computes a value of the
+variable randomly between the max and min values, puts the value into that variable's
+html input field, and sets that variable's dataQuizInputs[v] to true.
 
 Method interfacer.checkQuizAnswer is called by onclick of the ??? overlay buttons in the index.html file.
+It asks user for value, and if value is within a specified percentage of the correct value,
+alerts the user and sets the visibility of the cover ??? button to hidden.
 
-Method interfacer.copyData checks if (processUnits[n]['dataQuizInputs'][v]) is true. If true, then the value of that quiz input variable is diplayed as ??? when the user clicks a Copy Data button in order to get a table of data for the lab.
+Method interfacer.copyData checks if processUnits[n]['dataQuizInputs'][v] is true. If true, then the value of that quiz input variable is diplayed as ??? when the user clicks a Copy Data button in order to get a table of data for the lab.
