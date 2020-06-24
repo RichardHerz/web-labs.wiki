@@ -45,15 +45,17 @@ needs to have modifications to each of those input variable definitions in the u
 ...
   dataQuizInputs : [], // SPECIAL - set to true only for quiz input vars
 ```
-A new variable, qval, must be defined at the top of the initialize method. 
 
+A new variable, qval, must be defined at the top of the initialize method. 
 ```javascript
   initialize : function() {
     //
     // SPECIAL - THIS LAB IS A QUIZ
     let qval; // initialize qval
 ```
-For each variable in the process unit that is to be hidden to the user as a quiz input, you need the following for that variable in the initialize method. <i>Future work: Since this code is the same for all quiz variables, it could be put in a common JS function and then supplied with the process unit index and the quiz variable index.</i>
+The variables dataQuizInputs and qval are used in the code below for each quiz input variable. 
+
+For each variable in the process unit that is to be hidden to the user as a quiz input, you need the following for that variable in the initialize method. 
 
 ```javascript
     // SPECIAL - this is a quiz var - need to set quiz value & put in html input
@@ -64,5 +66,5 @@ For each variable in the process unit that is to be hidden to the user as a quiz
     document.getElementById(this.dataInputs[v]).setAttribute('value',qval); // this is html
     // $("#"+this.dataInputs[v]).val(qval); // this is jquery
 ``` 
-
+<i>Future work: Since the code above is the same for all quiz variables, it could be put in a common JS function and then supplied with a list of the process unit indexes and quiz variable indexes.</i>
 
