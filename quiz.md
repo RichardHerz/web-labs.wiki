@@ -38,7 +38,8 @@ __*Process Unit definition files*__
 A quiz is composed of one or more process units. Each process unit that defines a lab input variable
 needs to have modifications to each of those input variable definitions in the unit definition file. 
 
-First, define the array dataQuizInputs.
+First, define the array dataQuizInputs. This array is used in the process unit's initialize method, as
+described below, and also in the method interfacer.checkQuizAnswer in the common JS file process_interfacer.js. 
 
 ```javascript
   // define arrays to hold info for variables
