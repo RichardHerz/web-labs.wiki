@@ -21,9 +21,9 @@ process unit (object)
 		dataUnits[] // dimensional units (e.g., kg, m, s)
 		dataMin[]
 		dataMax[]
-		dataInitial[] // default used when user enteres NaN
+		dataInitial[] // default used when user enters NaN
 		dataValues[] // current value of parameter for use in copy data tables
-    dataQuizInputs[] // needed and true only for quiz input vars 
+                dataQuizInputs[] // needed and true only for quiz input vars 
 	arrays which hold plot data,
 	  those required are only those used to display info of this unit:
 		profileData[] // for plot type 'profile'
