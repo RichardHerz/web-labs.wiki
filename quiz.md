@@ -76,4 +76,4 @@ The common JS file process_interfacer.js contains two references to quiz labs:
 
 Method interfacer.checkQuizAnswer is called by onclick of the ??? overlay buttons in the index.html file.
 
-Method interfacer.copyData checks if (processUnits[n]['dataQuizInputs'][v]) is true. If true, then the value of that quiz input variable is not displayed when the user gets the table of data for the lab when the click a Copy Data button. 
+Method interfacer.copyData checks if (processUnits[n]['dataQuizInputs'][v]) is true. If true, then the value of that quiz input variable value is diplayed as ??? when the user clicks a Copy Data button in order to get a table of data for the lab.
