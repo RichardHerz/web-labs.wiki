@@ -22,7 +22,8 @@ In the info html file for the quiz lab, instructions to the user should be
 provided.
 
 In the main index.html file for the quiz lab, a button needs to be added to
-cover each input field for input values to be unknown to the user.
+cover each input field for input values to be unknown to the user. For example,
+here is a button to cover the input id="input_field_k_300K":
 
 ```html 
 <!-- NEW QUIZ -->
