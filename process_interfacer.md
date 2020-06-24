@@ -13,9 +13,9 @@ interfacer (object)
 		resetThisLab()
 		getInputValue(pUnitIndex,pVar)
 		updateUIparams()
-    initializeQuizVar(pUnitIndex,pVar)
+		initializeQuizVar(pUnitIndex,pVar)
 		checkQuizAnswer(pUnitIndex,pVar)
-    copyData(plotIndex)
+		copyData(plotIndex)
 ````
 Methods runThisLab, resetThisLab, and copyData are called by user clicks on UI buttons. Method updateUIparams can be called by user clicks on UI buttons or entries in UI fields. It calls the updateUIparams methods of all units. Unit updateUIparams methods may also be called by UI controls specific to a unit.
 
