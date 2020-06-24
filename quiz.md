@@ -1,3 +1,5 @@
+*June 24, 2020: web lab 7Q is a quiz*
+
 A quiz is a lab in which some input values are unknown
 to the user. The user needs to perform and analyze experiments
 in order to determine the unknown values.
