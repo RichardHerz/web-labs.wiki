@@ -39,6 +39,8 @@ __*Process Unit definition files*__
 A quiz is composed of one or more process units. Each process unit that defines a lab input variable
 needs to have modifications to each of those input variable definitions in the unit definition file. 
 
+First, define the array dataQuizInputs.
+
 ```javascript
   // define arrays to hold info for variables
   // these will be filled with values in method initialize()
@@ -55,7 +57,7 @@ A new variable, qval, must be defined at the top of the initialize method.
 ```
 The variables dataQuizInputs and qval are used in the code below for each quiz input variable. 
 
-For each variable in the process unit that is to be hidden to the user as a quiz input, you need the following for that variable in the initialize method. 
+For each variable in the process unit that is to be hidden to the user as a quiz input, you need the following at the end of the definitions for that variable in the initialize method. 
 
 ```javascript
     // SPECIAL - this is a quiz var - need to set quiz value & put in html input
