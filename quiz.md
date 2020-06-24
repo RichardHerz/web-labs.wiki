@@ -55,9 +55,9 @@ A new variable, qval, must be defined at the top of the initialize method.
     // SPECIAL - THIS LAB IS A QUIZ
     let qval; // initialize qval
 ```
-The variables dataQuizInputs and qval are used in the code below for each quiz input variable. 
+The array dataQuizInputs and variable qval are used in the code below for each quiz input variable. 
 
-For each variable in the process unit that is to be hidden to the user as a quiz input, you need the following at the end of the definitions for that variable in the initialize method. 
+For each variable in the process unit that is to be hidden to the user as a quiz input, you need the following at the end of the definitions for that variable in the initialize method. The array dataQuizInputs does not need a value to be specified for non-quiz variables. 
 
 ```javascript
     // SPECIAL - this is a quiz var - need to set quiz value & put in html input
@@ -68,7 +68,7 @@ For each variable in the process unit that is to be hidden to the user as a quiz
     document.getElementById(this.dataInputs[v]).setAttribute('value',qval); // this is html
     // $("#"+this.dataInputs[v]).val(qval); // this is jquery
 ``` 
-<i>Future work: Since the code above is the same for all quiz variables, it could be put in a common JS function and then supplied with a list of the process unit indexes and quiz variable indexes.</i>
+<i>Future work: Since the code above is the same for all quiz variables, it could be put in a common JS function and then supplied with a list of the process unit indexes and quiz variable indexes. In that case, the variable qval is not needed in the process unit definition.</i>
 
 __*Quiz methods in common JS files*__ 
 
