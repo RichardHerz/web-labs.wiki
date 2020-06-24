@@ -12,7 +12,7 @@ In a quiz, unknown input values are covered by buttons displaying "???". When th
 clicks on a ??? button, they are asked to supply a value. The lab tells
 the user whether or not they are correct. A correct answer is considered by
 the lab to be within some percent of the value used by the lab, e.g., +/- 20%.
-That percentage is defined in the method interfacer.checkQuizAnswer in file process_interfacer.js.
+That percentage is defined in the method interfacer.checkQuizAnswer in common JS file process_interfacer.js.
 
 Here is a list of files where additions to a regular lab are made in order to
 turn it into a quiz.
