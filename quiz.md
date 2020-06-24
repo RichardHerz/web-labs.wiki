@@ -23,11 +23,25 @@ provided.
 
 In the main index.html file for the quiz lab, a button needs to be added to
 cover each input field for input values to be unknown to the user. For example,
-here is a button to cover the input id="input_field_k_300K":
+here is a button to cover the input id="input_field_k_300K"
 
 ```html 
-<!-- NEW QUIZ -->
 <input type="button" id="button_quiz_k_300K" value="???"
    onclick="interfacer.checkQuizAnswer(0,0)">
    <!-- checkQuizAnswer argument is process unit index, var index in pu dataHeaders[] -->
+```
+__*CSS file*__
+
+Style definitions should be supplied for each ??? button added to the index.html file.
+
+__*Process Unit definition files*__ 
+
+A quiz is composed of one or more process units. Each process unit that defines a lab input variable
+needs to have modifications to each of those input variable definitions in the unit definition file. 
+
+```javascript
+  // define arrays to hold info for variables
+  // these will be filled with values in method initialize()
+...
+  dataQuizInputs : [], // SPECIAL - set to true only for quiz input vars
 ```
