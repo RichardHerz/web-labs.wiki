@@ -1,5 +1,3 @@
-Quiz labs are under development in June-July, 2020.
-
 A quiz is a lab in which some input values are unknown
 to the user. The user needs to perform and analyze experiments
 in order to determine the unknown values.
@@ -71,3 +69,10 @@ For each variable in the process unit that is to be hidden to the user as a quiz
 ``` 
 <i>Future work: Since the code above is the same for all quiz variables, it could be put in a common JS function and then supplied with a list of the process unit indexes and quiz variable indexes.</i>
 
+__*Quiz methods in common JS files*__ 
+
+The common JS file process_interfacer.js contains two references to quiz labs:
+
+Method interfacer.checkQuizAnswer is called by onclick of the ??? overlay buttons in the index.html file.
+
+Method interfacer.copyData checks if (processUnits[n]['dataQuizInputs'][v]) is true. If true, then the value of that quiz input variable is not displayed when the user gets the table of data for the lab when the click a Copy Data button. 
