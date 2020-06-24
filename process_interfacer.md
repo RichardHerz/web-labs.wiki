@@ -14,8 +14,11 @@ interfacer (object)
 		getInputValue(pUnitIndex,pVar)
 		updateUIparams()
 		copyData(plotIndex)
+		checkQuizAnswer(pUnitIndex,pVar)
 ````
 Methods runThisLab, resetThisLab, and copyData are called by user clicks on UI buttons. Method updateUIparams can be called by user clicks on UI buttons or entries in UI fields. It calls the updateUIparams methods of all units. Unit updateUIparams methods may also be called by UI controls specific to a unit. 
 
 Method getInputValue is called from the updateUIparams methods of individual units. Its input arguments are the index of the calling unit and the index of the unit's variable to which the input value is assigned. 
+
+Method checkQuizAnswer is called when the user clicks a ??? button in a quiz lab. The ??? buttons cover input fields whose values are to be hidden to the user until they supply a correct value.
 
