@@ -66,7 +66,7 @@ method interfacer.checkQuizAnswer in the common JS file process_interfacer.js.
   // define arrays to hold info for variables
   // these will be filled with values in method initialize()
 ...
-  dataQuizInputs : [], // SPECIAL for quizzes, set by interfacer.initializeQuizVar
+  dataQuizInputs : [], // SPECIAL for quizzes, set by interfacer.initializeQuizVars
 ```
 
 You need the following at the end of the unit's initialize method.
