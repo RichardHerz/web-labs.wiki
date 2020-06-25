@@ -85,9 +85,9 @@ __*Quiz methods in common JS files*__
 
 The common JS file process_interfacer.js contains three methods referring to quiz labs:
 
-Method interfacer.initializeQuizVar is called a process unit's initialize method
-during definition of each quiz input variable. It computes a value of the
-variable randomly between the max and min values, puts the value into that variable's
+Method interfacer.initializeQuizVars is called at the end of a process unit's initialize method.
+It computes a value of each quiz variable
+randomly between the max and min allowed, puts the value into each variable's
 html input field, and sets that variable's dataQuizInputs[v] to true.
 
 Method interfacer.checkQuizAnswer is called by onclick of the ??? overlay buttons in the index.html file.
