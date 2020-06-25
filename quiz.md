@@ -14,6 +14,11 @@ the user whether or not they are correct. A correct answer is considered by
 the lab to be within some percent of the value used by the lab, e.g., +/- 20%.
 That percentage is defined in the method interfacer.checkQuizAnswer in common JS file process_interfacer.js.
 
+*Note to instructors:* It is possible for students familiar with their web browser 
+to obtain the unknown values. Assignments must require students to turn in a
+copy of all their data and analysis work to show that they actually did the work
+required to obtain the answers.
+
 Here is a list of files where additions to a regular lab are made in order to
 turn it into a quiz.
 
