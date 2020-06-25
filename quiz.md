@@ -22,18 +22,32 @@ __*HTML files*__
 In the info html file for the quiz lab, instructions to the user should be
 provided.
 
-In the main index.html file for the quiz lab, a button needs to be added to
-cover each input field for input values to be unknown to the user. For example,
-here is a button to cover the input id="input_field_k_300K"
+In the main index.html file for the quiz lab, a field and a button needs to be
+added to cover each input field for input values to be unknown to the user. For example,
+here is a field and button to cover the input id="input_field_k_300K". They
+need to be listed in this order and after the variable's input field.
 
 ```html
-<input type="button" id="button_quiz_k_300K" value="???"
-   onclick="interfacer.checkQuizAnswer(0,0)">
-   <!-- checkQuizAnswer argument is process unit index, var index in pu dataHeaders[] -->
+  <!-- NEW QUIZ -->
+  <p id="field_quiz_transparent_k_300K"></p>
+  <input type="button" id="button_quiz_k_300K" value="???"
+    onclick="interfacer.checkQuizAnswer(0,0)">
+    <!-- checkQuizAnswer argument is process unit index, var index in pu dataHeaders[] -->
 ```
+
+The border-width of a quiz variable's input field should be set to 0px so that the input
+field looks different than the other input fields, since we don't want the user
+to be able to change the quiz variable value.
+
+The transparent field should
+have its opacity set to 0. Its presence will prevent changes to the input field and
+will let the contents of the input field to show through it, once the quiz input
+button is hidden after the user supplies a correct value.
+
 __*CSS file*__
 
-Style definitions should be supplied for each ??? button added to the index.html file.
+Style definitions should be supplied for each ??? button added to the index.html file,
+and for each transparent cover field.
 
 __*Process Unit definition files*__
 
