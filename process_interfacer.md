@@ -13,7 +13,7 @@ interfacer (object)
 		resetThisLab()
 		getInputValue(pUnitIndex,pVar)
 		updateUIparams()
-		initializeQuizVars(pUnitIndex,pVar)
+		initializeQuizVars(pUnitIndex,pVarArray)
 		checkQuizAnswer(pUnitIndex,pVar)
 		copyData(plotIndex)
 ````
