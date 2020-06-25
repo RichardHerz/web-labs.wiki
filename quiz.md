@@ -1,5 +1,10 @@
 *June 24, 2020: web lab 7Q is a quiz*
 
+*Note to instructors:* It is possible for students familiar with their web browser 
+to obtain the unknown values. Assignments must require students to turn in a
+copy of all their data and analysis work to show that they actually did the work
+required to obtain the answers.
+
 A quiz is a lab in which some input values are unknown
 to the user. The user needs to perform and analyze experiments
 in order to determine the unknown values.
@@ -13,11 +18,6 @@ clicks on a ??? button, they are asked to supply a value. The lab tells
 the user whether or not they are correct. A correct answer is considered by
 the lab to be within some percent of the value used by the lab, e.g., +/- 20%.
 That percentage is defined in the method interfacer.checkQuizAnswer in common JS file process_interfacer.js.
-
-*Note to instructors:* It is possible for students familiar with their web browser 
-to obtain the unknown values. Assignments must require students to turn in a
-copy of all their data and analysis work to show that they actually did the work
-required to obtain the answers.
 
 Here is a list of files where additions to a regular lab are made in order to
 turn it into a quiz.
@@ -69,11 +69,16 @@ method interfacer.checkQuizAnswer in the common JS file process_interfacer.js.
   dataQuizInputs : [], // SPECIAL for quizzes, set by interfacer.initializeQuizVar
 ```
 
-For each variable in the process unit that is to be hidden to the user as a quiz input, you need the following at the end of the definition for that variable in the initialize method.
+You need the following at the end of the unit's initialize method.
 
 ```javascript
-    // SPECIAL - this is a quiz input variable
-    interfacer.initializeQuizVar(this.unitIndex,v);
+    //
+    // SPECIAL - THIS LAB IS A QUIZ - set initial values of quiz unknowns
+    // requires declaration of dataQuizInputs array at top of this unit 
+    let qv = [0,1,2]; // list of indexes v of quiz input variables
+    interfacer.initializeQuizVars(this.unitIndex,qv);
+    //
+  }, // END of initialize()
 ```
 
 __*Quiz methods in common JS files*__
@@ -89,4 +94,6 @@ Method interfacer.checkQuizAnswer is called by onclick of the ??? overlay button
 It asks user for value, and if value is within a specified percentage of the correct value,
 alerts the user and sets the visibility of the cover ??? button to hidden.
 
-Method interfacer.copyData checks if processUnits[n]['dataQuizInputs'][v] is true. If true, then the value of that quiz input variable is diplayed as ??? when the user clicks a Copy Data button in order to get a table of data for the lab.
+Method interfacer.copyData checks if processUnits[n]['dataQuizInputs'][v] is true. 
+If true, then the value of that quiz input variable is displayed as ??? when the user 
+clicks a Copy Data button in order to get a table of data for the lab.
