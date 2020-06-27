@@ -16,16 +16,16 @@ We recommend that a regular lab is
 also provided in which all input values are known to the user so they can
 learn and practice before they attempt the quiz.
 
-In a quiz, unknown input values are covered by buttons displaying "???". When the user
+In a quiz, unknown input values are covered by buttons displaying ??? When the user
 clicks on a ??? button, they are asked to supply a value. The lab tells
 the user whether or not they are correct. A correct answer is considered by
 the lab to be within some percent of the value used by the lab, e.g., +/- 20%.
 That percentage is defined in the method interfacer.checkQuizAnswer in common
 JS file process_interfacer.js.
 
-While working a quiz to completion, you must keep the web tab open and must
+While working a quiz to completion, you must keep the web tab open and
 not refresh the tab. Reopening or refreshing the lab page will result in a
-new set of unknowns. 
+new set of unknowns.
 
 Here is a list of files where additions to a regular lab are made in order to
 turn it into a quiz.
@@ -36,9 +36,9 @@ In the info html file for the quiz lab, instructions to the user should be
 provided.
 
 In the main index.html file for the quiz lab, a field and a button needs to be
-added to cover each input field for input values to be unknown to the user. For example,
+added to cover each quiz input field. For example,
 here is a field and button to cover the input id="input_field_k_300K". They
-need to be listed in this order and after the variable's input field.
+must after the variable's input field and must be listed in this order:
 
 ```html
   <!-- NEW QUIZ -->
