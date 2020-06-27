@@ -1,6 +1,6 @@
 *June 24, 2020: web lab 7Q is a quiz*
 
-*Note to instructors:* It is possible for students familiar with their web browser 
+*Note to instructors:* It is possible for students familiar with their web browser
 to obtain the unknown values. Assignments must require students to turn in a
 copy of all their data and analysis work to show that they actually did the work
 required to obtain the answers.
@@ -19,7 +19,7 @@ the user whether or not they are correct. A correct answer is considered by
 the lab to be within some percent of the value used by the lab, e.g., +/- 20%.
 That percentage is defined in the method interfacer.checkQuizAnswer in common JS file process_interfacer.js.
 
-*Note to instructors:* It is possible for students familiar with their web browser 
+*Note to instructors:* It is possible for students familiar with their web browser
 to obtain the unknown values. Assignments must require students to turn in a
 copy of all their data and analysis work to show that they actually did the work
 required to obtain the answers.
@@ -45,6 +45,11 @@ need to be listed in this order and after the variable's input field.
     <!-- checkQuizAnswer argument is process unit index, var index in pu dataHeaders[] -->
 ```
 
+__*CSS file*__
+
+Style definitions should be supplied for each ??? button added to the index.html file,
+and for each transparent cover field.
+
 The border-width of a quiz variable's input field should be set to 0px so that the input
 field looks different than the other input fields, since we don't want the user
 to be able to change the quiz variable value.
@@ -53,11 +58,6 @@ The transparent field should
 have its opacity set to 0. Its presence will prevent changes to the input field and
 will let the contents of the input field to show through it, once the quiz input
 button is hidden after the user supplies a correct value.
-
-__*CSS file*__
-
-Style definitions should be supplied for each ??? button added to the index.html file,
-and for each transparent cover field.
 
 __*Process Unit definition files*__
 
@@ -79,7 +79,7 @@ You need the following at the end of the unit's initialize method.
 ```javascript
     //
     // SPECIAL - THIS LAB IS A QUIZ - set initial values of quiz unknowns
-    // requires declaration of dataQuizInputs array at top of this unit 
+    // requires declaration of dataQuizInputs array at top of this unit
     let qv = [0,1,2]; // list of indexes v of quiz input variables
     interfacer.initializeQuizVars(this.unitIndex,qv);
     //
@@ -99,6 +99,6 @@ Method interfacer.checkQuizAnswer is called by onclick of the ??? overlay button
 It asks user for value, and if value is within a specified percentage of the correct value,
 alerts the user and sets the visibility of the cover ??? button to hidden.
 
-Method interfacer.copyData checks if processUnits[n]['dataQuizInputs'][v] is true. 
-If true, then the value of that quiz input variable is displayed as ??? when the user 
+Method interfacer.copyData checks if processUnits[n]['dataQuizInputs'][v] is true.
+If true, then the value of that quiz input variable is displayed as ??? when the user
 clicks a Copy Data button in order to get a table of data for the lab.
