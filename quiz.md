@@ -47,8 +47,8 @@ need to be listed in this order and after the variable's input field.
 
 __*CSS file*__
 
-Style definitions should be supplied for each ??? button added to the index.html file,
-and for each transparent cover field.
+Style definitions should be supplied for each quiz input cover button and
+transparent cover field added to the index.html file.
 
 The border-width of a quiz variable's input field should be set to 0px so that the input
 field looks different than the other input fields, since we don't want the user
