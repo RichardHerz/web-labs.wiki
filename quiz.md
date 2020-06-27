@@ -1,11 +1,13 @@
 __*A quiz*__ is a lab in which some input values are unknown
 to the user. The user needs to perform and analyze experiments
-in order to determine the unknown values. As of July, 2020, Web Lab 7 is a quiz.
+in order to determine the unknown values.
 
-*Note to instructors:* It is possible for students familiar with javascript
+As of July, 2020, Web Lab 7 is a quiz.
+
+It is possible for students familiar with javascript
 to obtain the unknown values. Assignments must require students to turn in a
 copy of all their data and analysis work to show that they actually did the work
-required to obtain the answers. 
+required to obtain the answers.
 
 We recommend that a regular lab is
 also provided in which all input values are known to the user so they can
@@ -15,12 +17,8 @@ In a quiz, unknown input values are covered by buttons displaying "???". When th
 clicks on a ??? button, they are asked to supply a value. The lab tells
 the user whether or not they are correct. A correct answer is considered by
 the lab to be within some percent of the value used by the lab, e.g., +/- 20%.
-That percentage is defined in the method interfacer.checkQuizAnswer in common JS file process_interfacer.js.
-
-*Note to instructors:* It is possible for students familiar with their web browser
-to obtain the unknown values. Assignments must require students to turn in a
-copy of all their data and analysis work to show that they actually did the work
-required to obtain the answers.
+That percentage is defined in the method interfacer.checkQuizAnswer in common
+JS file process_interfacer.js.
 
 Here is a list of files where additions to a regular lab are made in order to
 turn it into a quiz.
