@@ -1,13 +1,11 @@
-*June 24, 2020: web lab 7Q is a quiz*
+__*A quiz*__ is a lab in which some input values are unknown
+to the user. The user needs to perform and analyze experiments
+in order to determine the unknown values. As of July, 2020, Web Lab 7 is a quiz.
 
-*Note to instructors:* It is possible for students familiar with their web browser
+*Note to instructors:* It is possible for students familiar with javascript
 to obtain the unknown values. Assignments must require students to turn in a
 copy of all their data and analysis work to show that they actually did the work
-required to obtain the answers.
-
-A quiz is a lab in which some input values are unknown
-to the user. The user needs to perform and analyze experiments
-in order to determine the unknown values.
+required to obtain the answers. 
 
 We recommend that a regular lab is
 also provided in which all input values are known to the user so they can
