@@ -88,12 +88,10 @@ You need the following at the end of the unit's initialize method.
 
 __*Quiz methods in common JS files*__
 
-The common JS file process_interfacer.js contains three methods referring to quiz labs:
+The common JS file process_interfacer.js contains several methods referring to quiz labs:
 
 Method interfacer.initializeQuizVars is called at the end of a process unit's initialize method.
-It computes a value of each quiz variable
-randomly between the max and min allowed, puts the value into each variable's
-html input field, and sets that variable's dataQuizInputs[v] to true.
+It computes a value of each quiz input variable randomly between the max and min allowed.
 
 Method interfacer.checkQuizAnswer is called by onclick of the ??? overlay buttons in the index.html file.
 It asks user for value, and if value is within a specified percentage of the correct value,
