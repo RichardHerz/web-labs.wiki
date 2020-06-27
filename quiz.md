@@ -2,7 +2,7 @@ __*A quiz*__ is a lab in which some input values are unknown
 to the user. The user needs to perform and analyze experiments
 in order to determine the unknown values.
 
-As of July, 2020, Web Lab 7 is a quiz.
+As of July, 2020, Web Lab 7Q is a quiz.
 
 It may be possible for students familiar with javascript
 to obtain the unknown values. Instructors may wish to post copies of the
