@@ -4,8 +4,11 @@ in order to determine the unknown values.
 
 As of July, 2020, Web Lab 7 is a quiz.
 
-It is possible for students familiar with javascript
-to obtain the unknown values. Assignments must require students to turn in a
+It may be possible for students familiar with javascript
+to obtain the unknown values. Instructors may wish to post copies of the
+javascript files which have been minified or obfuscated in order to inhibit this.
+
+Student assignments must require students to turn in a
 copy of all their data and analysis work to show that they actually did the work
 required to obtain the answers.
 
@@ -19,6 +22,10 @@ the user whether or not they are correct. A correct answer is considered by
 the lab to be within some percent of the value used by the lab, e.g., +/- 20%.
 That percentage is defined in the method interfacer.checkQuizAnswer in common
 JS file process_interfacer.js.
+
+While working a quiz to completion, you must keep the web tab open and must
+not refresh the tab. Reopening or refreshing the lab page will result in a
+new set of unknowns. 
 
 Here is a list of files where additions to a regular lab are made in order to
 turn it into a quiz.
