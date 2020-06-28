@@ -21,7 +21,7 @@ process unit (object)
 		dataUnits[] // dimensional units (e.g., kg, m, s)
 		dataMin[]
 		dataMax[]
-		dataInitial[] // default used when user enters NaN into input var field
+		dataDefault[] // used when NaN entered as input & to initialize plots
 		dataValues[] // current value of parameter for use in copy data tables
                 dataQuizInputs[] // needed and true only for quiz input var values unknown to user
 	arrays which hold plot data,
