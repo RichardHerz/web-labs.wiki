@@ -10,7 +10,8 @@ javascript files which have been minified or obfuscated in order to inhibit this
 
 Student assignments must require students to turn in a
 copy of all their data and analysis work to show that they actually did the work
-required to obtain the answers.
+required to obtain the answers. Students working independently will each get
+different quiz unknown values.
 
 We recommend that a regular lab is
 also provided in which all input values are known to the user so they can
