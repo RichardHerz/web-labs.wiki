@@ -78,7 +78,8 @@ method interfacer.checkQuizAnswer in the common JS file process_interfacer.js.
   dataQuizInputs : [], // SPECIAL for quizzes, set by interfacer.initializeQuizVars
 ```
 
-You need the following at the end of the unit's initialize method.
+You need the following at the end of the unit's initialize method, with
+appropriate variable indexes.
 
 ```javascript
     //
