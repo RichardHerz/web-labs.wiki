@@ -28,6 +28,10 @@ While working a quiz to completion, you must keep the web tab open and
 not refresh the tab. Reopening or refreshing the lab page will result in a
 new set of unknowns.
 
+Students can show they answered quiz values by clicking the button(s) to
+copy data to a table in a popup browser window. They can print that table to
+submit to the instructor.
+
 Here is a list of files where additions to a regular lab are made in order to
 turn it into a quiz.
 
