@@ -48,4 +48,4 @@ The specifications could be shortened by loading values as number-indexed elemen
 
 That, however, would make the code more difficult to read and write.
 
-While our strategy does result in more lines of code, they don't all have to be typed separately, with use of copy and paste and edit.
+While our strategy does result in more lines of code, they don't all have to be typed separately, with use of copy, paste and edit.
