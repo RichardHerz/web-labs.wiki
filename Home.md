@@ -12,7 +12,7 @@ __*Design Philosophy*__
 
 We have chosen to start the Labs using as much plain JavaScript as possible. One reason to use plain JavaScript is that we are new to coding HTML5 and are starting the Labs with a "plain sheet of paper" and are not sure to which, if any, framework to commit.
 
-We have tried to construct labs using one or more "process units" that are independent but which can get and receive data from each other. This independence allows new labs to be constructed by using existing process units from other labs and adding new ones.
+We construct labs using one or more "process units" which are independent but which can get and receive data from each other. This independence allows new labs to be constructed by using existing process units from old labs and adding new units.
 
 A lot of lines are used to specify the lab units and plot info.
 
