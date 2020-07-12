@@ -1,6 +1,6 @@
 The file process_units.js is specific to one lab. It defines the JS object processUnits. Object processUnits contains one or more child objects. Each child object defines one process unit. The contents of object processUnits must be only the process unit child objects.
 
-Process units are defined as indexed child objects in order to allow object controller to access all of them in a repeat using a numeric index. The order of the index numbers does not affect the simulation, however, if you change the order, then the references to other processUnits[] in the process unit definitions must be edited. 
+Process units are defined as indexed child objects in order to allow object controller to access all of them in a repeat using a numeric index. The order of the index numbers does not affect the simulation, however, if you change the order, then the references to other processUnits[] in the process unit definitions must be edited.
 
 The individual unit objects in one simulation may be defined in *one or more* of the following ways in a single instance of file process_units.js:
 
@@ -12,8 +12,10 @@ The individual unit objects in one simulation may be defined in *one or more* of
   processUnits[0].unitIndex = 0; // assign unitIndex to match processUnits index
   puReactor = null; // clear for garbage collection
 ```
-(3) defined in a separate file using a JS constructor function, then inserted into object processUnits in file process_units.js, e.g., 
+(3) defined in a separate file using a JS constructor function, then inserted into object processUnits in file process_units.js, e.g.,
 ```javascript
   processUnits[0] = new puHeatExchanger(0); // [] and () index # must match
 ```
-Method (3) is preferred in order to allow definition of private and public properties and methods in the process units. The current labs include use of all three methods. For example, see labs 1, 5 and 9 for use of method (3).
+__*Method (3) is preferred*__ in order to allow definition of private and public properties and methods in the process units. The current labs include use of all three methods. For example, see labs 1, 5 and 9 for use of method (3).
+
+An object constructor function is also used to generate the dot objects ("ants") within the single process unit in lab 0.
