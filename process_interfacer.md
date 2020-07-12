@@ -20,6 +20,8 @@ interfacer (object)
 ````
 Methods runThisLab, resetThisLab, and copyData are called by user clicks on UI buttons. Method updateUIparams can be called by user clicks on UI buttons or entries in UI fields. It calls the updateUIparams methods of all units. Unit updateUIparams methods may also be called by UI controls specific to a unit.
 
+Some of labs are not dynamic but provide one set of outputs. This is accomplished in the runThisLab method by only commanding the controller object to update the process one time. The tyoe of lab is specified by the object simParams.labType property, whose default is "Dynamic" and whose options include "Single" (point) and "Profile" (data plot).
+
 Method getInputValue is called from the updateUIparams methods of individual units. Its input arguments are the index of the calling unit and the index of the unit's variable to which the input value is assigned.
 
 Method interfacer.initializeQuizVars is called at the end of the initialize method of units which have quiz input variables.
