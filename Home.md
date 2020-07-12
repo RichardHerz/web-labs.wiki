@@ -12,7 +12,7 @@ In Dynamic labs, simulation time proceeds in incremental steps. At each step, al
 
 __*Design Philosophy*__
 
-We have chosen to start developing the Labs using as much plain JavaScript as possible. One reason to use plain JavaScript is that we are new to coding HTML5, are starting with a "blank sheet of paper" and are not sure to which, if any, framework to commit.
+We have chosen to start developing the Labs using plain JavaScript. We are new to coding HTML5, are starting with a "blank sheet of paper" and are not sure to which, if any, framework to commit.
 
 We construct labs using one or more "process units" which are independent but which can get and receive data from each other. This independence allows new labs to be constructed by using existing process units from old labs and adding new units.
 
