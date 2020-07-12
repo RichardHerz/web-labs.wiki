@@ -1,8 +1,10 @@
-__*Web Labs*__ is a project of [*ReactorLab.net*](http://reactorlab.net/web-labs/). Our purpose is to provide labs which help users understand physical systems through active participation.
+__*Web Labs*__ is a project of [*ReactorLab.net*](http://reactorlab.net/web-labs/).
+
+Our purpose is to provide labs which help users understand physical systems through active participation.
 
 Many of the labs are interactive simulations of the type "continuous simulation" or "system dynamics simulation." In this type of simulation, the system evolves continuously as simulation time proceeds. The user can change input parameter values during evolution of the system, thus changing the simulation results.
 
-Some of the labs are not dynamic but provide one set of outputs. This is accomplished in the interfacer object by only commanding the controller object to update the process one time. The tyoe of lab is specified by the object simParams.labType property, whose default is "Dynamic" and whose options include "Single" (point) and "Profile" (data plot).
+Some of labs are not dynamic but provide one set of outputs. This is accomplished in the interfacer object by only commanding the controller object to update the process one time. The tyoe of lab is specified by the object simParams.labType property, whose default is "Dynamic" and whose options include "Single" (point) and "Profile" (data plot).
 
 A lab is composed of one or more JavaScript objects representing process units. Each process unit object contains data describing its current and past state, and methods which provide for changes in the unit's state as simulation time proceeds. A process unit may exchange data with other process units.
 
