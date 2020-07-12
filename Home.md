@@ -4,7 +4,7 @@ Our purpose is to provide labs which help users understand physical systems thro
 
 Many of the labs are interactive simulations of the type "continuous simulation" or "system dynamics simulation." In this type of simulation, the system evolves continuously as simulation time proceeds. The user can change input parameter values during evolution of the system, thus changing the simulation results.
 
-Some labs are not dynamic but provide one set of outputs with each experiment. 
+Some labs are not dynamic but provide one set of outputs with each experiment.
 
 A lab is composed of one or more JavaScript objects representing process units. Each process unit object contains data describing its current and past state, and methods which provide for changes in the unit's state as simulation time proceeds. A process unit may exchange data with other process units.
 
@@ -12,7 +12,7 @@ Simulation time proceeds in incremental steps. At each step, all process units u
 
 __*Design Philosophy*__
 
-We have chosen to start the Labs using as much plain JavaScript as possible. One reason to use plain JavaScript is that we are new to coding HTML5 and are starting the Labs with a "plain sheet of paper" and are not sure to which, if any, framework to commit.
+We have chosen to start developing the Labs using as much plain JavaScript as possible. One reason to use plain JavaScript is that we are new to coding HTML5 and are starting the Labs with a "plain sheet of paper" and are not sure to which, if any, framework to commit.
 
 We construct labs using one or more "process units" which are independent but which can get and receive data from each other. This independence allows new labs to be constructed by using existing process units from old labs and adding new units.
 
