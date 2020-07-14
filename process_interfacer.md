@@ -24,6 +24,6 @@ Some of labs are not dynamic but provide one set of outputs. This is accomplishe
 
 Method getInputValue is called from the updateUIparams methods of individual units. Its input arguments are the index of the calling unit and the index of the unit's variable to which the input value is assigned.
 
-Method interfacer.initializeQuizVars is called at the end of the initialize method of units which have quiz input variables.
+Method initializeQuizVars is called at the end of the initialize method of units which have quiz input variables.
 
 Method checkQuizAnswer is called when the user clicks a ??? button in a quiz lab. The ??? buttons cover input fields whose values are to be hidden to the user until they supply a correct value.
