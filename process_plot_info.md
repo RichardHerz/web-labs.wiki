@@ -4,6 +4,31 @@ JS object plotInfo contains one method, initialize. This method is called by met
 
 Method controller.updateDisplay uses the length of object plotInfo after subtracting one for method initialize, in order to plot all the plots. 
 
+Variables from one or more process units can appear on one plot. This is an example of how variables are placed on a plot in object plotInfo: 
+
+```javascript
+    // ADD SETTINGS FOR EACH VARIABLE
+    //
+    let vnum = 0; // 1st variable
+    plotInfo[pnum]['varUnitIndex'][vnum] = 1; // value is index of unit in processUnits object
+    plotInfo[pnum]['var'][vnum] = 1; // value is variable index in plot data array 
+
+```
+
+Index pnum is the index of the plot in the lab, starting at index 0 for the first plot. Index vnum is the order of the variable in the list of variables for the plot, starting at index 0. The order in which variables are placed on the plot is not important. 
+
+The value of ```plotInfo[pnum]['varUnitIndex'][vnum]``` is the index in object processUnits of the process unit that contains this variable. 
+
+The value of ```plotInfo[pnum]['var'][vnum]``` is the index of that variable in its unit's plot data array. The types of data arrays which may be involved in a unit are:
+
+```javascript
+    arrays which hold plot data,
+	  those required are only those used to display info of this unit:
+		profileData[] // for plot type 'profile'
+		stripData[] // for plot type 'strip'
+		colorCanvasData[] // for plot type 'canvas'
+```
+
 Each variable listed in plotInfo has a varShow option. A value of 'show' displays the variable on the plot and in the plot legend. A value of 'tabled' does not show the variable on the plot nor in the legend. A value of 'hide' or other value shows the variable in the legend but not on the plot. All variables listed in plotInfo show in the popup table produced by the Copy Data buttons, which call the interfacer.copyData() method in file process_interfacer.js. Variables not listed in plotInfo will not appear in the plot, legend nor table. 
 
 Checkboxes can be placed next to a plot to allow the user to show or hide variables on the plot. This is useful for plots with many variables. Clicking the check box would be handled by JS code that changes the varShow option for the variable.
