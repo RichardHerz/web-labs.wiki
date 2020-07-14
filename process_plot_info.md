@@ -29,6 +29,8 @@ The value of ```plotInfo[pnum]['var'][vnum]``` is the index of that variable in 
 		colorCanvasData[] // for plot type 'canvas'
 ```
 
+Examples of labs with a plot that shows variables from more than one unit include labs 3, 5 and 9. 
+
 Each variable listed in plotInfo has a varShow option. A value of 'show' displays the variable on the plot and in the plot legend. A value of 'tabled' does not show the variable on the plot nor in the legend. A value of 'hide' or other value shows the variable in the legend but not on the plot. All variables listed in plotInfo show in the popup table produced by the Copy Data buttons, which call the interfacer.copyData() method in file process_interfacer.js. Variables not listed in plotInfo will not appear in the plot, legend nor table. 
 
 Checkboxes can be placed next to a plot to allow the user to show or hide variables on the plot. This is useful for plots with many variables. Clicking the check box would be handled by JS code that changes the varShow option for the variable.
