@@ -36,3 +36,7 @@ Each variable listed in plotInfo has a varShow option. A value of 'show' display
 Checkboxes can be placed next to a plot to allow the user to show or hide variables on the plot. This is useful for plots with many variables. Clicking the check box would be handled by JS code that changes the varShow option for the variable.
 
 The legend for a plot can be shown or hidden by setting the plotLegendShow option of the variable to true (1) or false (0).  
+
+For plots with a fixed number of points at constant x locations filled initially and kept constant, then plot has numberPoints + 1 pts and set numberPoints <= than width of plot in HTML pixels for fast plotting. 
+
+For labs with x,y pairs added together in unit updateDisplay methods at arbitrary locations, the plotInfo numberPoints statement is optional or value = "" or 0.
