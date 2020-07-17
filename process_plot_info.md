@@ -37,8 +37,6 @@ Checkboxes can be placed next to a plot to allow the user to show or hide variab
 
 The legend for a plot can be shown or hidden by setting the plotLegendShow option of the variable to true (1) or false (0).  
 
-For plots with a fixed number of points at constant x locations filled initially and kept constant, then plot has numberPoints + 1 pts and set numberPoints <= than width of plot in HTML pixels for fast plotting.
+For plots with a fixed number of points at constant x locations filled initially and kept constant, set numberPoints <= than width of plot in HTML pixels for fast plotting.
 
 For labs with x,y pairs added together in unit updateDisplay methods at arbitrary locations, the plotInfo numberPoints statement is optional or value = "" or 0 and, usually, plotDataPoints = 1 (true) and plotDataLines = 0 (false)
-
-A value of ```plotInfo[plotIndex]['numberPoints']``` is required to copy plot data to table by interfacer.copyData() method.
