@@ -39,4 +39,37 @@ The legend for a plot can be shown or hidden by setting the plotLegendShow optio
 
 For plots with a fixed number of points at constant x locations filled initially and kept constant, set numberPoints <= than width of plot in HTML pixels for fast plotting.
 
-For labs with x,y pairs added together in unit updateDisplay methods at arbitrary locations, the plotInfo numberPoints statement is optional or value = "" or 0 and, usually, plotDataPoints = 1 (true) and plotDataLines = 0 (false)
+For labs with x,y pairs added together in unit updateDisplay methods at arbitrary locations, the plotInfo numberPoints statement is optional or value = "" or 0 and, usually, plotDataPoints = 1 (true) and plotDataLines = 0 (false).
+
+__*Info previously in process_plot_info.js file comments*__
+
+WARNING: in process units, local data array names for plotting must be
+         'profileData' for ['type'] = 'profile'
+         'stripData' for ['type'] = 'strip'
+         'colorCanvasData' for ['type'] = 'canvas'
+
+Plotting is called by the controller object and not individual process units in order that a plot may contain data from more than one process unit.
+
+Some options may be optional for some plotting packages, such as plotDataSeriesColors for flot.js package, in which case default values will be used by the plotting package, e.g.,
+* plotDataLines default is true (= 1)
+* plotDataPoints default is false (= 0)
+
+More than one plot can be put one one web page by defining multiple object children, where the first index plotInfo[0] is the plot number index (starting at 0).
+
+For plots with fixed number of points at constant x locations filled initially and kept constant, then plot has plotInfo[pnum]['numberPoints'] + 1 pts and set numberPoints < = than width of plot in HTML pixels for fast plotting.
+
+WARNING: All unit variable data arrays on same plot with fixed number of points must have same length of data arrays for that plot.
+
+WARNING: Some labs require plotInfo[pnum]['numberPoints'] value to be set here for some plots because the units use it to set number of integration nodes or other values - in those units, set numberPoints <= than width of plot in HTML pixels for fast plotting, whereas, for other labs and plots, plotInfo[pnum]['numberPoints'] is optional.
+
+For plots with x,y pairs added together in unit updateDisplay methods at arbitrary locations, numberPoints statement is optional or value = "" or 0 and, usually, plotDataPoints = 1 (true) and plotDataLines = 0 (false).
+
+Method interfacer.copyData() uses length of first data array on plot, not plotInfo[pnum]['numberPoints'] plotter object does not use plotInfo[pnum]['numberPoints'].
+
+After the controller.openThisLab() function in process_controller.js calls method initialize() here, this object will contain a child object for each plot.
+
+In process_controller.js, the function controller.updateDisplay() uses the length of plotInfo after subtracting 1 for method initialize, in order to plot all the plots. If you add another method, you need to update the length correction in updateDisplay().
+
+Method plotInfo.initialize() is run after all process units' initialize() methods have been run by controller.openThisLab() so that it can use values from the units, e.g., processUnits[unum]['dataMin'][1].
+
+WARNING: some of these object properties may be changed during operation of the program, e.g., show, scale.
