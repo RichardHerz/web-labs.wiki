@@ -72,4 +72,19 @@ In process_controller.js, the function controller.updateDisplay() uses the lengt
 
 Method plotInfo.initialize() is run after all process units' initialize() methods have been run by controller.openThisLab() so that it can use values from the units, e.g., processUnits[unum]['dataMin'][1].
 
+All units' reset() methods are then called after all initialize calls so units' reset methods can use all info in plotInfo.
+
 WARNING: some of these object properties may be changed during operation of the program, e.g., show, scale.
+
+For profile and strip chart plots, object plotter gets the number of points for a plot from the length of the data array for the first variable on the plot. The data arrays are filled in process unit updateDisplay methods. Object plotter does NOT use info in ```plotInfo[pnum]['numberPoints']``` for profile and strip plots. 
+
+Plots involving only one process unit do not need units to access ```plotInfo[pnum]['numberPoints']``` in order to initialize their data arrays, although that can be done if desired. The goal is to have the numeric literal specifying the number of points appear in only one place, either the unit reset() method or plotInfo, with the other place getting the value by reference. 
+
+Plots involving more than one process unit should access unit data arrays of the same length in order to avoid errors (arrays too short) and to have all data appear on the plot (arrays too long). This can be does by setting the plot length in ```plotInfo[pnum]['numberPoints']``` and having all units' reset() methods access that number in order to initialize their data arrays. 
+
+For color canvas plots, object plotter gets the number of x (horizontal, 'time') and y (vertical, 'space') locations from the plotInfo data for the plot:
+``` 
+let numTimePts = plotInfo[pIndex]['varTimePts'];
+let numSpacePts = plotInfo[pIndex]['varSpacePts'];
+```
+The goal is to have the numeric literals specifying the number of time and space points appear in only one place, either the unit reset() method or plotInfo, with the other place getting the value by reference.
