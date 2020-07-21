@@ -64,7 +64,7 @@ WARNING: Some labs require plotInfo[pnum]['numberPoints'] value to be set here f
 
 For plots with x,y pairs added together in unit updateDisplay methods at arbitrary locations, numberPoints statement is optional or value = "" or 0 and, usually, plotDataPoints = 1 (true) and plotDataLines = 0 (false).
 
-Method interfacer.copyData() uses length of first data array on plot, not plotInfo[pnum]['numberPoints'] plotter object does not use plotInfo[pnum]['numberPoints'].
+Method interfacer.copyData() uses length of first data array on plot, not plotInfo[pnum]['numberPoints']. The plotter object does not use plotInfo[pnum]['numberPoints'].
 
 After the controller.openThisLab() function in process_controller.js calls method initialize() here, this object will contain a child object for each plot.
 
