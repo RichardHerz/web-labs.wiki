@@ -2,7 +2,7 @@ __*Web Labs*__ is a project of [*ReactorLab.net*](http://reactorlab.net/web-labs
 
 Our purpose is to provide labs which help users understand physical systems through active participation. 
 
-Please let us know if you have any comments or are interested in building your own labs by sending us an email. Thanks! ![@](http://reactorlab.net/wp-content/uploads/2019/02/mrc.png).
+Please let us know if you have any comments or are interested in building your own labs by sending us an email. Thanks! ![@](http://reactorlab.net/wp-content/uploads/2019/02/mrc.png)
 
 Many of the labs are interactive simulations of the type "continuous simulation" or "system dynamics simulation." In this type of simulation, the system evolves continuously as simulation time proceeds. The user can change input parameter values during evolution of the system, thus changing the simulation results.
 
