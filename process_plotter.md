@@ -10,7 +10,7 @@ These labs have examples of all three types of plots: Lab 2 – Dynamic diffusio
 
 Once the data is accessed, a single, static x-y plot is displayed the each updateDisplay call from the controller object. The difference is that profile plots display the variation of a variable over a static field of the independent variable, such as space within a process unit. In contrast, a strip chart plot displays the variation of a variable over a scrolling window of simulation time. Both types of plots will change at each updateState as long as at least one variable in the display has not reached steady state.
 
-The method plotter.getPlotData() gets profile plot data from unit arrays which must be named profileData, and gets strip chart data from unit arrays which must be named stripData. The structure of the two data arrays is the same but different names are used because data is loaded into each array differently during a process unit's updateDisplay() method. For a profile plot, all y values are changed over a series of constant x values. For a strip chart plot, a new x,y value pair is pushed into the array and the oldest pair dropped off.
+The method plotter.getPlotData() gets profile plot data from unit arrays which must be named profileData, and gets strip chart data from unit arrays which must be named stripData. The structure of the two data arrays is the same but different names are used because data is loaded into each array differently during a process unit's updateDisplay() method. For a profile plot, all y values are changed over a series of constant x values (or vice versa). For a strip chart plot, a new x,y value pair is pushed into the array and the oldest pair dropped off.
 
 HTML color canvas plots display the color-coded variation of a variable over a two-dimensional field, either a 2D space or a space-time field. Note that the size of HTML canvas elements must be specified by size attributes in the HTML canvas tag and not by CSS.
 
@@ -50,4 +50,3 @@ let numTimePts = plotInfo[pIndex]['varTimePts'];
 let numSpacePts = plotInfo[pIndex]['varSpacePts'];
 ```
 The goal is to have the numeric literals specifying the number of time and space points appear in only one place, either the unit reset() method or plotInfo, with the other place getting the value by reference.
-
