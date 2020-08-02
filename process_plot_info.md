@@ -83,7 +83,7 @@ Plots involving more than one process unit should access unit data arrays of the
 
 For color canvas plots, object plotter gets the number of x (horizontal, 'time') and y (vertical, 'space') locations from the plotInfo data for the plot. The index ['numberPoints'], which may appear in plotInfo definitions of profile and strip plots, is not used by color canvas plots.
 ```
-let numTimePts = plotInfo[pIndex]['varTimePts'];
-let numSpacePts = plotInfo[pIndex]['varSpacePts'];
+plotInfo[pIndex]['varTimePts']; // horizontal axis, initialization adds 1 extra point
+plotInfo[pIndex]['varSpacePts']; // vertical axis 
 ```
 The goal is to have the numeric literals specifying the number of time and space points appear in only one place, either the unit reset() method or plotInfo, with the other place getting the value by reference.
