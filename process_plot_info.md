@@ -6,7 +6,7 @@ Object plotInfo contains one method, plotInfo.initialize(). Object plotInfo and 
 
 The method controller.openThisLab() calls plotInfo.initialize() after all the process unit object initialize methods have been called. This is done so that plotInfo child objects, the plot definitions, can use information from the units, such as dataUnits, arrays which hold the dimensional units of variables.
 
-Method controller.updateDisplay() uses the length of object plotInfo, after subtracting 1 for method initialize, in order to plot all of the plots. If you add another method, then you need to update the length correction in controller.updateDisplay(). The method interfacer.copyData() uses the plot definitions in order to write a table of data from the plot to a popup window. 
+The method interfacer.copyData() uses the plot definitions in order to write a table of data from the plot to a popup window. 
 
 The plot ```plotInfo[pnum]['type']``` can be set to equal 'profile', 'strip', 'single', 'canvas', or another type. The profile, strip and single plot types are x,y plots which differ only in the manner in which their data arrays are updated in the units. In profile plots, x values in the unit's profileData array remain constant and all y values are updated each simulation step (or vice versa). In single plots, a new x,y pair is added to the singleData array. In strip plots, a new x,y pair is pushed onto the unit's stripData array and the oldest one dropped.
 
