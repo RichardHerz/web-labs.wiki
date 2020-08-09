@@ -2,9 +2,11 @@ The file process_plotter_info.js is specific to one lab. It defines object plotI
 
 Methods in object plotter, which generates the plots on the web page, are called by controller.updateDisplay() and not the individual process unit updateDisplay methods. This is so one plot may plot variables from more than one unit. The updateDisplay methods in the process units update the data in the data arrays of their own unit, which are then read by object plotter to generate the plots.
 
-Object plotInfo contains one method, initialize. Object plotInfo and method initialize are required to be present whether or not you have a plot in the lab. Method initialize defines one child object of plotInfo for each plot.
+Object plotInfo contains one method, plotInfo.initialize(). Object plotInfo and method initialize are required to be present even if you do not have a plot in the lab. Method initialize defines one child object of plotInfo for each plot.
 
-Method controller.updateDisplay() uses the length of object plotInfo after subtracting one for method initialize, in order to plot all of the plots. If you add another method, you need to update the length correction in controller.updateDisplay().
+The method controller.openThisLab() calls plotInfo.initialize() after all the process unit object initialize methods have been called. This is done so that plotInfo child objects, the plot definitions, can use information from the units, such as dataUnits, arrays which hold the dimensional units of variables.
+
+Method controller.updateDisplay() uses the length of object plotInfo, after subtracting 1 for method initialize, in order to plot all of the plots. If you add another method, then you need to update the length correction in controller.updateDisplay(). The method interfacer.copyData() uses the plot definitions in order to write a table of data from the plot to a popup window. 
 
 The plot ```plotInfo[pnum]['type']``` can be set to equal 'profile', 'strip', 'single', 'canvas', or another type. The profile, strip and single plot types are x,y plots which differ only in the manner in which their data arrays are updated in the units. In profile plots, x values in the unit's profileData array remain constant and all y values are updated each simulation step (or vice versa). In single plots, a new x,y pair is added to the singleData array. In strip plots, a new x,y pair is pushed onto the unit's stripData array and the oldest one dropped.
 

@@ -6,16 +6,14 @@ The individual unit objects in one simulation may be defined in *one or more* of
 
 (1) defined in the file process_units.js
 
-(2) defined as a JS object in a separate file, then inserted into object processUnits in file process_units.js, e.g.,
+(2) defined as an object in a separate file, then inserted into object processUnits in file process_units.js, e.g.,
 ```javascript
   processUnits[0] = puReactor; // puReactor is an object defined in file puReactor.js
   processUnits[0].unitIndex = 0; // assign unitIndex to match processUnits index
   puReactor = null; // clear for garbage collection
 ```
-(3) defined in a separate file using a JS constructor function, then inserted into object processUnits in file process_units.js, e.g.,
+(3) defined in a separate file using a class definition or a constructor function, then inserted into object processUnits in file process_units.js, e.g.,
 ```javascript
   processUnits[0] = new puHeatExchanger(0); // [] and () index # must match
 ```
 __*Method (3) is preferred*__ in order to allow definition of private and public properties and methods in the process units. The current labs include use of all three methods. For example, see labs 1, 5 and 9 for use of method (3).
-
-An object constructor function is also used to generate the dot objects ("ants") within the single process unit in lab 0.
