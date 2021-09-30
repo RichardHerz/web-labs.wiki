@@ -6,7 +6,7 @@ Please let us know if you have any comments, or are interested in building your 
 
 Many of the labs are interactive simulations of the type "continuous simulation" or "system dynamics simulation." In this type of simulation, the system evolves continuously as simulation time proceeds. The user can change input parameter values during evolution of the system, thus changing the simulation results.
 
-Some labs are not dynamic but provide one set of outputs with each experiment.
+Some labs are not dynamic but provide one set of outputs with each experiment. Labs 13-15 and 16-18 are like this. 
 
 A lab is composed of one or more JavaScript objects representing process units. Each process unit object contains data describing its current and past state, and methods which provide for changes in the unit's state as simulation time proceeds. A process unit may exchange data with other process units.
 
