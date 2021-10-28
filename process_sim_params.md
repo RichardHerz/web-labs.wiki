@@ -6,7 +6,9 @@ These parameters are used in all labs:
 
 * simStepRepeats, the integer number of unit updates between display updates in object controller; set = 1 for the non-dynamic lab type, since controller.simTime, currently (July, 2020), is used for run count in non-dynamic labs.
 
-* simTimeStep, the simulation time step value for a unit update; set = 1 for the non-dynamic lab type, since simTime currently (July, 2020) used for run count in that lab type.
+* simTimeStep, the simulation time step value for a unit update; set = 1 for the non-dynamic lab type, since simTime currently (July, 2020) used for run count in that lab type. 
+
+* WARNING: watch for numerical instabilities and oscillations with this Euler method of time stepping. If suspected, reduce simTimeStep until results do not change. Also see ability to adjust a process unit's internal unitStepRepeats for fast responding units.
 
 * simTimeUnits, used by interfacer.copyData() for 'Dynamic' lab types to display in tables.
 
