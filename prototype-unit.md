@@ -9,7 +9,7 @@ process unit (object)
 	top-level variables:
 		unitIndex // used by this.updateUIparams() method
 		name // used by interfacer.copyData()
-		unitStepRepeats // specific constant value, used by this.updateState()
+		unitStepRepeats // specified constant value, used by this.updateState()
 		unitTimeStep // computed value, used by this.updateState()
 		ssCheckSum // used by this.checkForSteadyState()
 		residenceTime // used by controller.checkForSteadyState()
