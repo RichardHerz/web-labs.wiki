@@ -1,6 +1,8 @@
 The file process_plotter_flot.js is common to all labs. It defines JS object plotter, whose methods generate plots of simulation data on the web page.
 
-This particular file name contains the suffix ```_flot```, since it contains a method specific to the FLOT plotting library: plotter.plotPlotData(). Other plotter methods are independent of FLOT. Our intention, on future use of another plotting library, is to duplicate this file and create versions for the other libraries.
+This particular file name contains the suffix ```_flot```, since it contains a method specific to the FLOT plotting library: plotter.plotPlotData(). Other plotter methods are independent of FLOT. 
+
+Our intention, on future use of another plotting library, is to duplicate this file and create versions for the other libraries. There are many other plotting libraries for data visualization available for use with javascript. 
 
 The plotter methods are called by the method controller.updateDisplay() in file process_controller.js.
 
