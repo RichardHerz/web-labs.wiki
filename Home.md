@@ -16,7 +16,7 @@ __*Design Philosophy*__
 
 We are developing the Labs using plain JavaScript, with few or no libraries. 
 
-We construct labs using one or more "process units" which are independent objects but which can get and receive data from each other. This independence allows new labs to be constructed by using existing process units from old labs and adding new units.
+We construct labs using one or more "process units" which are independent objects but which can send and receive data from each other. This independence allows new labs to be constructed by using existing process units from old labs and adding new units. This is an example of modular simulation. 
 
 We have tried to make the code easy to read and understand. Because of this reason, relatively many lines are used to specify lab units and plot info.
 
