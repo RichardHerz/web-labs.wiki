@@ -48,8 +48,6 @@ And in a process unit's initialize method, variables are specified like this:
     etc.
 ```
 
-The specifications could be shortened by loading values as number-indexed elements into a single array.
-
-That, however, would make the code more difficult to read and write.
+The specifications could be shortened by loading values as number-indexed elements into a single array. That, however, would make the code more difficult to read and write.
 
 While our strategy does result in more lines of code, they don't all have to be typed separately, with use of copy, paste and edit.
