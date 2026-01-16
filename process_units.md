@@ -8,15 +8,15 @@ The individual unit objects in one simulation may be defined in *one or more* of
 
 (2) Defined as an object in a separate file, then inserted into object processUnits in file process_units.js, e.g.,
 ```javascript
-let processUnits = new Object();
-processUnits[0] = Object.create(puAdiabaticPackedBedPFR);
-processUnits[0].unitIndex = 0;
+  const processUnits = [];
+  processUnits[0] = Object.create(puAdiabaticPackedBedPFR);
+  processUnits[0].unitIndex = 0;
 ```
 Web lab 8 is an example of method (2).
 
 (3) Defined in a separate file using a class definition or a constructor function, then inserted into object processUnits in file process_units.js, e.g.,
 ```javascript
-  let processUnits = new Object();
+  const processUnits = [];
   processUnits[0] = new puHeatExchanger(0); // [] and () index # must match
 ```
 __*Method (3) is preferred*__ in order to allow definition of private and public properties and methods in the process units. The current labs include use of all three methods. For example, see labs 1, 5 and 9 for use of method (3).
