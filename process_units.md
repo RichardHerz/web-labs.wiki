@@ -11,8 +11,6 @@ The individual unit objects in one simulation may be defined in *one or more* of
 let processUnits = new Object();
 processUnits[0] = Object.create(puAdiabaticPackedBedPFR);
 processUnits[0].unitIndex = 0;
-// optionally, clear separate process units for garbage collection
-puAdiabaticPackedBedPFR = null;
 ```
 Web lab 8 is an example of method (2).
 
