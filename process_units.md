@@ -4,17 +4,17 @@ Process units are defined as indexed child objects in order to allow object cont
 
 The individual unit objects in one simulation may be defined in *one or more* of the following ways in a single instance of file process_units.js:
 
-(1) Defined as an object in the file process_units.js. Web labs 3 and 4 use this method. 
+(1) Defined as an array object in the file process_units.js. Web labs 3 and 4 use this method. 
 
-(2) Defined as an object in a separate file, then inserted into object processUnits in file process_units.js, e.g.,
+(2) Defined as an array object in a separate file, then inserted into object processUnits in file process_units.js, e.g.,
 ```javascript
   const processUnits = [];
   processUnits[0] = Object.create(puAdiabaticPackedBedPFR);
-  processUnits[0].unitIndex = 0;
+  processUnits[0].unitIndex = 0; // assigned integer must match that in [] 
 ```
 Web lab 8 is an example of method (2).
 
-(3) Defined in a separate file using a class definition or a constructor function, then inserted into object processUnits in file process_units.js, e.g.,
+(3) Defined in a separate file using a class definition or a constructor function, then inserted into array object processUnits in file process_units.js, e.g.,
 ```javascript
   const processUnits = [];
   processUnits[0] = new puHeatExchanger(0); // [] and () index # must match
