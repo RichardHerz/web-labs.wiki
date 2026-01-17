@@ -1,6 +1,6 @@
 The file process_units.js is specific to one lab. It defines the JS object processUnits. Object processUnits contains one or more child objects. Each child object defines one process unit. The contents of object processUnits must be only the process unit child objects.
 
-Process units are defined as indexed child objects in order to allow object controller to access all of them in a repeat using a numeric index. The order of the index numbers does not affect the simulation, however, if you change the order, then the references to other processUnits[] in the process unit definitions must be edited at the specification of inputs to the unit from other units.
+Process units are defined as indexed objects in an array object in order to allow object controller to access all of them in a repeat using a numeric index. The order of the index numbers does not affect the simulation, however, if you change the order, then the references to other processUnits[] in the process unit definitions must be edited at the specification of inputs to the unit from other units.
 
 The individual unit objects in one simulation may be defined in *one or more* of the following ways in a single instance of file process_units.js:
 
